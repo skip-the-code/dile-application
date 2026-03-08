@@ -1,0 +1,52 @@
+[
+  {
+    "id": "a2-1", "level": "a2", "topic": "work",
+    "title": "Un día de trabajo",
+    "text": "Ana trabaja en una oficina en el centro de la ciudad. Llega a las nueve de la mañana y sale a las seis de la tarde. Come en un restaurante cerca de la oficina. Su jefa es muy exigente pero justa. Ana está aprendiendo a usar programas nuevos de computadora.",
+    "questions": [
+      { "q": "¿A qué hora llega Ana al trabajo?", "options": ["A las ocho", "A las nueve", "A las diez", "A las once"], "correct": 1 },
+      { "q": "¿Cómo es la jefa de Ana?", "options": ["Amable y relajada", "Exigente pero justa", "Aburrida", "Muy rápida"], "correct": 1 },
+      { "q": "¿Qué está aprendiendo Ana?", "options": ["Un idioma nuevo", "A cocinar", "A manejar", "A usar programas de computadora"], "correct": 3 }
+    ]
+  },
+  {
+    "id": "a2-2", "level": "a2", "topic": "food",
+    "title": "El mercado",
+    "text": "Los sábados, Rodrigo va al mercado con su mamá. Compran frutas, verduras y carne. A Rodrigo le gustan las fresas y los mangos. El mercado tiene muchos colores y olores. Los vendedores son amigables y los precios son buenos.",
+    "questions": [
+      { "q": "¿Cuándo va Rodrigo al mercado?", "options": ["Los domingos", "Los viernes", "Los sábados", "Los lunes"], "correct": 2 },
+      { "q": "¿Qué frutas le gustan a Rodrigo?", "options": ["Manzanas y peras", "Fresas y mangos", "Uvas y naranjas", "Plátanos y guayabas"], "correct": 1 },
+      { "q": "¿Cómo son los precios en el mercado?", "options": ["Muy caros", "Buenos", "Malos", "Gratis"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "a2-3", "level": "a2", "topic": "travel",
+    "title": "El transporte en la ciudad",
+    "text": "En muchas ciudades de Latinoamérica, la gente usa el metro, el camión y el taxi para moverse. El metro es rápido pero a veces está muy lleno. Los camiones son más baratos pero más lentos. Los taxis son cómodos pero cuestan más. Muchas personas también usan aplicaciones para pedir un taxi.",
+    "questions": [
+      { "q": "¿Cuál es el medio de transporte más barato?", "options": ["El taxi", "El metro", "El camión", "El autobús privado"], "correct": 2 },
+      { "q": "¿Cómo es el metro?", "options": ["Lento pero barato", "Rápido pero a veces lleno", "Cómodo y vacío", "Caro pero puntual"], "correct": 1 },
+      { "q": "¿Para qué usan las aplicaciones?", "options": ["Para pagar el metro", "Para comprar comida", "Para pedir un taxi", "Para ver el tráfico"], "correct": 2 }
+    ]
+  },
+  {
+    "id": "a2-4", "level": "a2", "topic": "daily-life",
+    "title": "Mi rutina del día",
+    "text": "Me llamo Laura. Me levanto a las seis y media. Desayuno café y tostadas. Salgo de casa a las ocho. Trabajo en una tienda. Al mediodía como con mis compañeras. Por la tarde, voy al gimnasio. En la noche leo un libro o veo televisión.",
+    "questions": [
+      { "q": "¿A qué hora se levanta Laura?", "options": ["A las seis", "A las seis y media", "A las siete", "A las ocho"], "correct": 1 },
+      { "q": "¿Qué hace Laura al mediodía?", "options": ["Hace ejercicio", "Duerme", "Come con sus compañeras", "Estudia"], "correct": 2 },
+      { "q": "¿Qué hace por la tarde?", "options": ["Ve películas", "Va al gimnasio", "Lee libros", "Sale con amigos"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "a2-5", "level": "a2", "topic": "society",
+    "title": "El reciclaje en casa",
+    "text": "En muchas ciudades hay programas de reciclaje. En casa de Daniela, hay tres contenedores: uno para papel, otro para plástico y otro para basura orgánica. Es importante separar la basura para proteger el medio ambiente. Daniela enseña a sus hijos a reciclar desde pequeños.",
+    "questions": [
+      { "q": "¿Cuántos contenedores tiene la casa de Daniela?", "options": ["Dos", "Tres", "Cuatro", "Uno"], "correct": 1 },
+      { "q": "¿Por qué es importante separar la basura?", "options": ["Para ganar dinero", "Para proteger el medio ambiente", "Porque es obligatorio", "Para reducir el trabajo"], "correct": 1 },
+      { "q": "¿A quiénes enseña Daniela a reciclar?", "options": ["A sus vecinos", "A sus compañeros de trabajo", "A sus hijos", "A sus padres"], "correct": 2 }
+    ]
+  }
+]

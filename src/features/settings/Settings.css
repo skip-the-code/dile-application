@@ -1,0 +1,312 @@
+/* ── Settings page ── */
+.settings-screen {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2.5rem var(--content-pad) 3.5rem;
+  min-height: 100dvh;
+}
+
+.settings-nav {
+  display: none;
+}
+
+.settings-page-header {
+  padding: 0.5rem 0 1.5rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.5rem;
+}
+
+.settings-page-title {
+  font-size: 1.6rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: var(--text);
+}
+
+.settings-page-sub {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+/* ── Sections ── */
+.settings-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-bottom: 1.75rem;
+}
+
+.settings-section-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.settings-section-label {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.settings-connected-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #276749;
+  background: #f0fff4;
+  border: 1px solid #c6f6d5;
+  border-radius: 99px;
+  padding: 0.15rem 0.55rem;
+}
+
+/* ── Card ── */
+.settings-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  padding: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+/* ── Field row (read-only info) ── */
+.settings-field-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.settings-field-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--surface-2);
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.settings-field-info { flex: 1; }
+.settings-field-title { font-size: 0.9rem; font-weight: 600; color: var(--text); }
+.settings-field-sub   { font-size: 0.75rem; color: var(--text-muted); margin-top: 0.1rem; line-height: 1.45; }
+
+.settings-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.dot-ok   { background: #48bb78; }
+.dot-warn { background: #ed8936; }
+
+/* ── Form fields ── */
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.settings-label {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+}
+
+.settings-input-wrap {
+  display: flex;
+  gap: 0;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+
+.settings-input-wrap:focus-within {
+  border-color: var(--text-muted);
+}
+
+.settings-input-wrap .settings-input {
+  border: none;
+  border-radius: 0;
+  flex: 1;
+}
+
+.settings-input-wrap .settings-input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.settings-input {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-family: 'Menlo', 'Monaco', monospace;
+  background: var(--surface);
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+  letter-spacing: 0.02em;
+}
+
+.settings-input:focus {
+  border-color: var(--text-muted);
+}
+
+.settings-input::placeholder {
+  color: var(--border);
+  font-family: inherit;
+  letter-spacing: 0;
+}
+
+.settings-input-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  background: var(--surface-2);
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.12s;
+  flex-shrink: 0;
+}
+
+.settings-input-action:hover { color: var(--text); }
+
+.settings-field-hint {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.settings-link {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+/* ── Action buttons ── */
+.settings-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.settings-btn-test,
+.settings-btn-save {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.15s;
+  border: 1.5px solid;
+  white-space: nowrap;
+}
+
+.settings-btn-test {
+  background: var(--card-bg);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.settings-btn-test:hover:not(:disabled) {
+  border-color: var(--text-muted);
+  background: var(--surface-2);
+}
+
+.settings-btn-test:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.settings-btn-save {
+  background: var(--text);
+  border-color: var(--text);
+  color: #fff;
+  margin-left: auto;
+}
+
+.settings-btn-save:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.settings-btn-save:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.settings-btn-save.saved {
+  background: #276749;
+  border-color: #276749;
+}
+
+/* ── Error box ── */
+.settings-error-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: #fff5f5;
+  border: 1.5px solid #fed7d7;
+  color: #c53030;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.settings-error-box svg { flex-shrink: 0; margin-top: 2px; }
+
+/* ── Disconnect ── */
+.settings-disconnect {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: none;
+  border: none;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-family: inherit;
+  padding: 0;
+  transition: color 0.12s;
+}
+
+.settings-disconnect:hover { color: #e53e3e; }
+
+/* ── Spinner ── */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.spin { animation: spin 0.8s linear infinite; }

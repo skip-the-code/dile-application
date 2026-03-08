@@ -1,0 +1,321 @@
+/* ── Library screen ── */
+.lib-screen {
+  display: flex;
+  flex-direction: column;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 2.5rem var(--content-pad) 3.5rem;
+  min-height: 100dvh;
+  gap: 1rem;
+}
+
+.lib-header-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.lib-intro {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  margin-top: 0.25rem;
+}
+
+/* ── Tabs ── */
+.lib-tabs {
+  display: flex;
+  gap: 0.3rem;
+  border-bottom: 2px solid var(--border);
+}
+
+.lib-tab {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: color 0.12s;
+  white-space: nowrap;
+}
+.lib-tab:hover { color: var(--text); }
+.lib-tab-active {
+  color: var(--red) !important;
+  border-bottom-color: var(--red);
+}
+
+/* Phrase detail */
+.lib-phrase-literal {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 0.2rem;
+}
+
+.lib-phrase-context {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ── Search ── */
+.lib-search {
+  width: 100%;
+  padding: 0.65rem 0.9rem;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-family: inherit;
+  background: var(--surface);
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.lib-search:focus { border-color: var(--text-muted); }
+
+/* ── Theme grid ── */
+.lib-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+}
+
+@media (max-width: 600px) {
+  .lib-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 380px) {
+  .lib-grid { grid-template-columns: 1fr; }
+}
+
+.lib-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1rem 0.9rem 0.9rem;
+  background: var(--card-bg);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  transition: all 0.15s;
+  overflow: hidden;
+  gap: 0.2rem;
+}
+
+.lib-card:hover:not(.lib-card-soon) {
+  border-color: var(--accent, var(--text-muted));
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.lib-card-soon {
+  opacity: 0.5;
+  cursor: default;
+  pointer-events: none;
+}
+
+.lib-card-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent, var(--border));
+}
+
+.lib-soon-lock {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  color: var(--text-muted);
+}
+
+.lib-card-title {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.01em;
+  margin-top: 0.5rem;
+}
+
+.lib-card-title-en {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-bottom: 0.2rem;
+}
+
+.lib-card-desc {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.lib-card-count {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--accent, var(--text-muted));
+  margin-top: 0.35rem;
+}
+
+/* ── Theme hero ── */
+.lib-theme-hero {
+  position: relative;
+  padding: 1.25rem 1rem 1rem;
+  background: var(--card-bg);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  margin-bottom: 1.25rem;
+  overflow: hidden;
+}
+
+.lib-theme-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent, var(--text));
+}
+
+.lib-theme-title {
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  margin-top: 0.3rem;
+}
+
+.lib-theme-subtitle {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+}
+
+.lib-theme-desc {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.lib-theme-count {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent, var(--text-muted));
+  margin-top: 0.4rem;
+}
+
+/* ── Word list ── */
+.lib-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.lib-word-row {
+  border-bottom: 1px solid var(--border);
+  transition: background 0.12s;
+}
+
+.lib-word-row:last-child { border-bottom: none; }
+
+.lib-word-row.expanded { background: var(--surface-2); }
+
+.lib-word-main {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 0.9rem;
+  cursor: pointer;
+  gap: 0.5rem;
+}
+
+.lib-word-text {
+  flex: 1;
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.lib-word-es {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.lib-word-en {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.lib-word-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.lib-speak-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid var(--border);
+  border-radius: 50%;
+  background: var(--card-bg);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.12s;
+  flex-shrink: 0;
+}
+
+.lib-speak-btn:hover:not(:disabled) { border-color: var(--text-muted); color: var(--text); }
+.lib-speak-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.lib-expand-icon {
+  display: flex;
+  align-items: center;
+  color: var(--text-muted);
+}
+
+/* ── Example ── */
+.lib-word-example {
+  padding: 0 0.9rem 0.75rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.lib-example-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.lib-example-es {
+  flex: 1;
+  font-size: 0.85rem;
+  color: var(--text);
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.lib-example-en {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}

@@ -1,0 +1,438 @@
+.stats-screen {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 2.5rem var(--content-pad) 3.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  min-height: 100dvh;
+}
+
+/* ── Page header ── */
+.stats-page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.stats-title {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+.stats-sub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+.stats-level-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  background: linear-gradient(135deg, #1a1a2e 0%, #2d3068 100%);
+  color: #fff;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+.stats-level-num {
+  font-size: 1.1rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.stats-level-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  opacity: 0.75;
+  letter-spacing: 0.04em;
+}
+
+/* ── XP level progress bar ── */
+.stats-xp-bar-card {
+  background: var(--card-bg);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+  box-shadow: var(--shadow-xs);
+}
+
+.stats-xp-bar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.55rem;
+}
+
+.stats-xp-bar-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.stats-xp-bar-xp {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.stats-xp-track {
+  width: 100%;
+  height: 8px;
+  background: var(--surface-2);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.stats-xp-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--red), #f59e0b);
+  border-radius: 99px;
+  transition: width 0.6s ease;
+}
+
+/* ── Hero stat cards ── */
+.stats-hero-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.65rem;
+}
+
+@media (max-width: 560px) {
+  .stats-hero-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.stats-hero-card {
+  background: var(--card-bg);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  text-align: center;
+  box-shadow: var(--shadow-xs);
+}
+
+.stats-streak-card {
+  border-color: #fed7aa;
+  background: linear-gradient(135deg, #fff7ed 0%, #fff 60%);
+}
+
+.stats-hero-icon {
+  opacity: 0.85;
+}
+
+.stats-hero-num {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--text);
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.stats-hero-label {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* ── Tabs ── */
+.stats-tabs {
+  display: flex;
+  gap: 0.3rem;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 0;
+}
+
+.stats-tab {
+  padding: 0.5rem 0.9rem;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: color 0.12s;
+  white-space: nowrap;
+}
+
+.stats-tab:hover { color: var(--text); }
+
+.stats-tab-active {
+  color: var(--red) !important;
+  border-bottom-color: var(--red);
+}
+
+/* ── Card wrapper ── */
+.stats-card {
+  background: var(--card-bg);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.25rem;
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.stats-card-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.stats-card-title {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.015em;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.stats-card-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* ── Bar chart ── */
+.stats-bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.3rem;
+  height: 100px;
+}
+
+.stats-bar-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  height: 100%;
+}
+
+.stats-bar-track {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  background: var(--surface-2);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.stats-bar-fill {
+  width: 100%;
+  background: color-mix(in srgb, var(--red) 55%, transparent);
+  border-radius: 5px;
+  transition: height 0.4s ease;
+  min-height: 0;
+}
+
+.stats-bar-today {
+  background: var(--red);
+}
+
+.stats-bar-day {
+  font-size: 0.6rem;
+  color: var(--text-faint);
+  font-weight: 500;
+}
+
+.stats-bar-day-today {
+  color: var(--red);
+  font-weight: 700;
+}
+
+/* ── Quick stats row ── */
+.stats-quick-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.65rem;
+}
+
+.stats-quick-card {
+  background: var(--card-bg);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  text-align: center;
+  box-shadow: var(--shadow-xs);
+}
+
+.stats-quick-num {
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+
+.stats-quick-label {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+/* ── Last active ── */
+.stats-last-active {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  padding: 0.1rem 0;
+}
+
+.stats-streak-lost {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+/* ── Skills breakdown ── */
+.stats-skill-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.stats-skill-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.stats-skill-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.stats-skill-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.stats-skill-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stats-skill-label {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.stats-skill-acc {
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.stats-skill-bar-track {
+  width: 100%;
+  height: 6px;
+  background: var(--surface-2);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.stats-skill-bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.5s ease;
+  min-width: 0;
+}
+
+.stats-skill-total {
+  font-size: 0.7rem;
+  color: var(--text-faint);
+}
+
+/* ── Achievements ── */
+.stats-ach-progress {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-left: auto;
+}
+
+.stats-achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+}
+
+@media (max-width: 500px) {
+  .stats-achievements-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.stats-ach-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.9rem 0.6rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  text-align: center;
+  transition: border-color 0.12s;
+}
+
+.stats-ach-unlocked {
+  background: var(--card-bg);
+  border-color: #fbbf24;
+  box-shadow: 0 0 0 1px #fef3c720;
+}
+
+.stats-ach-locked {
+  background: var(--surface);
+  opacity: 0.5;
+}
+
+.stats-ach-emoji {
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.6rem;
+}
+
+.stats-ach-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.stats-ach-desc {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  line-height: 1.35;
+}

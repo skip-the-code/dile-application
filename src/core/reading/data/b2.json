@@ -1,0 +1,52 @@
+[
+  {
+    "id": "b2-1", "level": "b2", "topic": "work",
+    "title": "El emprendimiento en Latinoamérica",
+    "text": "En la última década, el ecosistema de startups en Latinoamérica ha crecido de manera significativa. Ciudades como Ciudad de México, Bogotá, Buenos Aires y São Paulo se han posicionado como hubs de innovación. Sin embargo, los emprendedores de la región enfrentan desafíos particulares: acceso limitado a capital de riesgo, marcos regulatorios complejos y una penetración bancaria desigual. A pesar de esto, el sector fintech ha logrado llenar muchos de esos vacíos, ofreciendo soluciones financieras a poblaciones que históricamente han sido excluidas del sistema bancario formal.",
+    "questions": [
+      { "q": "¿Qué sector se menciona como clave para superar las barreras financieras?", "options": ["El sector inmobiliario", "El sector fintech", "La banca tradicional", "El sector agrícola"], "correct": 1 },
+      { "q": "¿Cuál NO es uno de los desafíos que menciona el texto?", "options": ["Acceso limitado a capital de riesgo", "Marcos regulatorios complejos", "Falta de talento técnico", "Penetración bancaria desigual"], "correct": 2 },
+      { "q": "¿Qué han logrado las soluciones fintech según el texto?", "options": ["Reemplazar a todos los bancos", "Ofrecer servicios a poblaciones excluidas del sistema bancario", "Reducir el emprendimiento informal", "Atraer inversión extranjera directa"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "b2-2", "level": "b2", "topic": "society",
+    "title": "La vivienda en las grandes ciudades",
+    "text": "El acceso a la vivienda se ha convertido en uno de los problemas más urgentes de las metrópolis latinoamericanas. El aumento sostenido de los alquileres, impulsado en parte por plataformas de renta corta como Airbnb, ha desplazado a miles de familias de los centros urbanos hacia la periferia. Al mismo tiempo, la especulación inmobiliaria y la falta de políticas públicas efectivas han agravado la situación. Algunos gobiernos locales han comenzado a implementar regulaciones para limitar la renta corta y proteger el mercado de vivienda residencial.",
+    "questions": [
+      { "q": "¿Cuál es uno de los factores que ha subido los alquileres?", "options": ["La baja demanda de vivienda", "Las plataformas de renta corta como Airbnb", "La construcción excesiva de apartamentos", "Los bajos salarios de la población"], "correct": 1 },
+      { "q": "¿Qué ha ocurrido con las familias desplazadas?", "options": ["Se fueron a otros países", "Se mudaron a la periferia de las ciudades", "Compraron casas en el centro", "Formaron cooperativas de vivienda"], "correct": 1 },
+      { "q": "¿Qué medida están tomando algunos gobiernos?", "options": ["Prohibir toda construcción nueva", "Regular la renta corta para proteger el mercado residencial", "Subvencionar plataformas como Airbnb", "Reducir los impuestos inmobiliarios"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "b2-3", "level": "b2", "topic": "language",
+    "title": "La identidad lingüística en Latinoamérica",
+    "text": "El español latinoamericano no es uniforme: existen diferencias notables entre el español del Caribe, el del Cono Sur, el de los Andes y el de México y Centroamérica. Estas variaciones incluyen el vocabulario, la entonación, el ritmo y ciertas estructuras gramaticales. Por ejemplo, el uso de 'ustedes' en lugar de 'vosotros' es universal en Latinoamérica, mientras que el 'vos' —en lugar de 'tú'— es común en Argentina, Uruguay y partes de Centroamérica. Lejos de ser un problema, esta diversidad es una muestra de la riqueza cultural del continente.",
+    "questions": [
+      { "q": "¿Qué pronombre usan Argentina, Uruguay y partes de Centroamérica en lugar de 'tú'?", "options": ["Usted", "Vosotros", "Vos", "Él"], "correct": 2 },
+      { "q": "¿Qué caracteriza las diferencias entre regiones del español latinoamericano?", "options": ["Solo diferencias de vocabulario", "Vocabulario, entonación, ritmo y estructura gramatical", "Solo diferencias de pronunciación", "Diferencias en el alfabeto usado"], "correct": 1 },
+      { "q": "¿Cómo califica el texto la diversidad lingüística de Latinoamérica?", "options": ["Como un problema de comunicación", "Como una muestra de riqueza cultural", "Como un obstáculo para la unidad", "Como algo que debe estandarizarse"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "b2-4", "level": "b2", "topic": "tech",
+    "title": "La brecha digital en América Latina",
+    "text": "A pesar del auge de la tecnología, en América Latina persiste una profunda brecha digital. Millones de personas en zonas rurales aún carecen de acceso a internet de calidad, lo que limita sus oportunidades educativas y laborales. Si bien los teléfonos inteligentes han democratizado cierto acceso a la información, la conectividad móvil no sustituye a una conexión de banda ancha estable. Los expertos señalan que sin políticas públicas que garanticen infraestructura tecnológica equitativa, la desigualdad digital seguirá reproduciendo otras formas de desigualdad social.",
+    "questions": [
+      { "q": "¿Quiénes son los más afectados por la brecha digital según el texto?", "options": ["Los jóvenes universitarios", "Las personas en zonas rurales", "Los trabajadores de tecnología", "Los empresarios del sector digital"], "correct": 1 },
+      { "q": "¿Qué limitación tienen los teléfonos inteligentes según el texto?", "options": ["Son demasiado caros para la mayoría", "No sustituyen a una conexión de banda ancha estable", "Causan dependencia tecnológica", "Solo sirven para entretenimiento"], "correct": 1 },
+      { "q": "¿Qué advierten los expertos sobre la desigualdad digital?", "options": ["Que desaparecerá sola con el tiempo", "Que reproduce otras formas de desigualdad social", "Que solo afecta a adultos mayores", "Que la solución es el mercado privado"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "b2-5", "level": "b2", "topic": "food",
+    "title": "La cocina de fusión latinoamericana",
+    "text": "En los últimos años, la gastronomía latinoamericana ha ganado reconocimiento mundial gracias a chefs que combinan técnicas culinarias europeas y asiáticas con ingredientes autóctonos. Esta llamada 'cocina de fusión' no solo ha colocado a restaurantes latinoamericanos en las listas de los mejores del mundo, sino que también ha generado un debate: ¿es auténtico este tipo de cocina, o representa una desconexión de las tradiciones populares? Para muchos cocineros, la respuesta está en equilibrar la innovación con el respeto a las recetas y sabores de sus abuelas.",
+    "questions": [
+      { "q": "¿Qué caracteriza a la cocina de fusión latinoamericana?", "options": ["Solo usa ingredientes importados", "Combina técnicas internacionales con ingredientes autóctonos", "Replica exactamente la cocina europea", "Elimina los platos tradicionales"], "correct": 1 },
+      { "q": "¿Qué debate ha generado la cocina de fusión?", "options": ["Si los chefs deben estudiar en Europa", "Si es auténtica o representa una desconexión de tradiciones", "Si debe incluir ingredientes asiáticos", "Si los restaurantes deben ser más accesibles"], "correct": 1 },
+      { "q": "Según el texto, ¿cuál es la clave del equilibrio para muchos cocineros?", "options": ["Ganar premios internacionales", "Usar solo técnicas europeas", "Innovar respetando recetas y sabores tradicionales", "Exportar la cocina a otros países"], "correct": 2 }
+    ]
+  }
+]

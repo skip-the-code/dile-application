@@ -1,0 +1,142 @@
+[
+  {
+    "id": "a2-g1", "level": "a2", "category": "Adjectives",
+    "title": "Concordancia de adjetivos",
+    "rule": "Adjectives agree in gender AND number with the noun they describe. Add -a for feminine, -s/-es for plural. Adjectives ending in -e or a consonant usually don't change for gender.",
+    "examples": [
+      { "es": "un chico alto / una chica alta / unos chicos altos / unas chicas altas", "en": "a tall boy / a tall girl / some tall boys / some tall girls" },
+      { "es": "un problema difícil / unas preguntas difíciles (no gender change)", "en": "a difficult problem / some difficult questions" },
+      { "es": "el libro rojo / la mochila roja / los coches rojos", "en": "the red book / the red bag / the red cars" }
+    ]
+  },
+  {
+    "id": "a2-g2", "level": "a2", "category": "Adjectives",
+    "title": "Posición de los adjetivos",
+    "rule": "Most descriptive adjectives follow the noun in Spanish. However, some common adjectives precede the noun: bueno, malo, grande (becomes gran before sg noun), pequeño, primer(o), últim(o). Placing an adjective before vs after can subtly shift meaning.",
+    "examples": [
+      { "es": "una casa grande / una gran casa (impressive house)", "en": "a large house / a great house" },
+      { "es": "el primer día / el día primero (the very first)", "en": "the first day (ordinal) / the actual first day" },
+      { "es": "un buen amigo / un amigo bueno (a morally good friend)", "en": "a good friend / a genuinely good friend" }
+    ]
+  },
+  {
+    "id": "a2-g3", "level": "a2", "category": "Past Tenses",
+    "title": "Pretérito indefinido — verbos regulares",
+    "rule": "Used for completed past actions at a specific time. -AR: -é, -aste, -ó, -amos, -aron. -ER/-IR: -í, -iste, -ió, -imos, -ieron. Note: nosotros form is the same as present for -AR; context clarifies.",
+    "examples": [
+      { "es": "Ayer comí tacos con mi familia.", "en": "Yesterday I ate tacos with my family." },
+      { "es": "Ella llegó tarde a la reunión.", "en": "She arrived late to the meeting." },
+      { "es": "¿Qué hiciste el fin de semana?", "en": "What did you do over the weekend?" }
+    ]
+  },
+  {
+    "id": "a2-g4", "level": "a2", "category": "Past Tenses",
+    "title": "Pretérito — irregulares frecuentes",
+    "rule": "Key irregular preterite forms: ser/ir (fui, fuiste, fue, fuimos, fueron), hacer (hice, hiciste, hizo, hicimos, hicieron), tener (tuve, tuviste, tuvo, tuvimos, tuvieron), estar (estuve…), poder (pude…), decir (dije…), venir (vine…).",
+    "examples": [
+      { "es": "Fui al cine ayer. / Fuimos juntos.", "en": "I went to the cinema yesterday. / We went together." },
+      { "es": "Hice la tarea por la noche.", "en": "I did the homework at night." },
+      { "es": "No pude dormir. / Tuve un sueño raro.", "en": "I couldn't sleep. / I had a strange dream." }
+    ]
+  },
+  {
+    "id": "a2-g5", "level": "a2", "category": "Future & Conditional",
+    "title": "Ir + a + infinitivo (futuro próximo)",
+    "rule": "Use ir + a + infinitive to express what you are going to do. This is the most common way to express the future in spoken Latin American Spanish. Conjugate ir: voy, vas, va, vamos, van.",
+    "examples": [
+      { "es": "Voy a comer con mi familia esta noche.", "en": "I'm going to eat with my family tonight." },
+      { "es": "Ella va a renunciar al trabajo.", "en": "She's going to quit her job." },
+      { "es": "¿Qué van a hacer ustedes este fin de semana?", "en": "What are you all going to do this weekend?" }
+    ]
+  },
+  {
+    "id": "a2-g6", "level": "a2", "category": "Pronouns",
+    "title": "Pronombres de objeto directo",
+    "rule": "Direct object pronouns replace the person or thing receiving the action: me (me), te (you), lo/la (him/her/it), nos (us), los/las (them). They go before conjugated verbs or attached to infinitives/gerunds.",
+    "examples": [
+      { "es": "¿Ves la película? — Sí, la veo.", "en": "Do you see the movie? — Yes, I see it." },
+      { "es": "Te quiero mucho.", "en": "I love you a lot." },
+      { "es": "Voy a llamarlo esta tarde. / Lo voy a llamar.", "en": "I'm going to call him this afternoon." }
+    ]
+  },
+  {
+    "id": "a2-g7", "level": "a2", "category": "Pronouns",
+    "title": "Pronombres de objeto indirecto",
+    "rule": "Indirect object pronouns indicate to whom/for whom: me, te, le, nos, les. le/les → se before lo/la/los/las. In Latin American Spanish, 'le' often replaces 'lo' for masculine persons (leísmo is less common than in Spain).",
+    "examples": [
+      { "es": "Le doy el libro a ella. / Le doy el libro.", "en": "I give the book to her." },
+      { "es": "Me mandaron un mensaje.", "en": "They sent me a message." },
+      { "es": "¿Le dijiste la verdad? — Sí, se la dije.", "en": "Did you tell her the truth? — Yes, I told it to her." }
+    ]
+  },
+  {
+    "id": "a2-g8", "level": "a2", "category": "Pronouns",
+    "title": "Demostrativos: este, ese, aquel",
+    "rule": "Demonstrative adjectives/pronouns: este/esta/estos/estas (this/these — close), ese/esa/esos/esas (that/those — medium distance), aquel/aquella/aquellos/aquellas (that/those — far). Modern Spanish no longer requires accent marks on pronouns.",
+    "examples": [
+      { "es": "Este libro es mío. / ¿Me das ese?", "en": "This book is mine. / Can you give me that one?" },
+      { "es": "Estos zapatos son caros. / Aquellos son más baratos.", "en": "These shoes are expensive. / Those (over there) are cheaper." },
+      { "es": "Eso no me gusta. / Esto es lo mejor.", "en": "I don't like that. / This is the best." }
+    ]
+  },
+  {
+    "id": "a2-g9", "level": "a2", "category": "Ser & Estar",
+    "title": "Hay — existencia e impersonal",
+    "rule": "'Hay' (from haber) means 'there is / there are'. It is invariable — no number agreement. Used for existence, not location of known objects. Don't confuse with está/están (location of a specific known thing).",
+    "examples": [
+      { "es": "Hay un banco cerca de aquí.", "en": "There is a bank near here. (existence)" },
+      { "es": "Hay muchos estudiantes en la clase.", "en": "There are many students in the class." },
+      { "es": "El banco está en la Calle 5. (specific, known)", "en": "The bank is on 5th Street. (specific location)" }
+    ]
+  },
+  {
+    "id": "a2-g10", "level": "a2", "category": "Prepositions",
+    "title": "Preposiciones esenciales: a, de, en, con, por, para",
+    "rule": "a: direction/destination, indirect object marker before people. de: origin, material, possession. en: location/time. con: with. por: cause/reason, duration, exchange. para: purpose/goal, recipient, deadline.",
+    "examples": [
+      { "es": "Voy a la tienda. / Llamo a mi mamá.", "en": "I'm going to the store. / I'm calling my mom. (personal a)" },
+      { "es": "Esta mesa es de madera. / Es el coche de Luis.", "en": "This table is made of wood. / It's Luis's car." },
+      { "es": "Estudio para aprender. / Lo compré por diez pesos.", "en": "I study in order to learn. / I bought it for ten pesos." }
+    ]
+  },
+  {
+    "id": "a2-g11", "level": "a2", "category": "Prepositions",
+    "title": "Expresiones de lugar con preposiciones",
+    "rule": "Location expressions: en (in/at), delante de (in front of), detrás de (behind), encima de (on top of), debajo de (under), al lado de (next to), dentro de (inside), fuera de (outside), entre (between).",
+    "examples": [
+      { "es": "El gato está debajo de la mesa.", "en": "The cat is under the table." },
+      { "es": "La farmacia está al lado del banco.", "en": "The pharmacy is next to the bank." },
+      { "es": "Vive entre el parque y el supermercado.", "en": "She lives between the park and the supermarket." }
+    ]
+  },
+  {
+    "id": "a2-g12", "level": "a2", "category": "Irregular Verbs",
+    "title": "Verbos con cambio de raíz en presente",
+    "rule": "Stem-changing verbs change the stressed vowel in all forms except nosotros. e→ie: querer (quiero), volver (o→ue), poder (puedo), pedir (e→i). These changes only occur in the present indicative and subjunctive.",
+    "examples": [
+      { "es": "quiero / quieres / quiere / queremos / quieren", "en": "I want / you want / he wants / we want / they want" },
+      { "es": "puedo / puedes / puede / podemos / pueden", "en": "I can / you can / he can / we can / they can" },
+      { "es": "¿Qué pides de comer? — Pido el pollo.", "en": "What do you order to eat? — I'll order the chicken." }
+    ]
+  },
+  {
+    "id": "a2-g13", "level": "a2", "category": "Present Tense",
+    "title": "Gustar — verbos de agrado",
+    "rule": "Gustar (to like) works backwards: the thing liked is the subject, and the person is the indirect object. Use gusta for singular/infinitive, gustan for plural. Same pattern: encantar, molestar, interesar, doler.",
+    "examples": [
+      { "es": "Me gusta el café. / Me gustan los tacos.", "en": "I like coffee. / I like tacos." },
+      { "es": "Le encanta bailar salsa.", "en": "She loves dancing salsa." },
+      { "es": "¿Te molesta el ruido? / Nos interesa la historia.", "en": "Does the noise bother you? / We're interested in history." }
+    ]
+  },
+  {
+    "id": "a2-g14", "level": "a2", "category": "Question Words",
+    "title": "Preguntas con preposición",
+    "rule": "In Spanish, prepositions always precede the question word — never at the end of the sentence. Common combinations: ¿con quién?, ¿a qué hora?, ¿de dónde?, ¿para qué?, ¿por qué?",
+    "examples": [
+      { "es": "¿Con quién fuiste al cine? — Fui con mi novio.", "en": "Who did you go to the cinema with? — I went with my boyfriend." },
+      { "es": "¿De dónde eres? — Soy de México.", "en": "Where are you from? — I'm from Mexico." },
+      { "es": "¿Para qué estudias tanto? — Para aprobar.", "en": "Why do you study so much? — To pass." }
+    ]
+  }
+]

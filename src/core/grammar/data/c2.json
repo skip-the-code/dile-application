@@ -1,0 +1,122 @@
+[
+  {
+    "id": "c2-g1", "level": "c2", "category": "Subjunctive",
+    "title": "Subjuntivo pluscuamperfecto (3ª condicional)",
+    "rule": "Past perfect subjunctive = hubiera/hubiese + past participle. Used in: (1) third conditional (if + had + past participle → would have), (2) ojalá for regrets about past, (3) after past triggers requiring pluperfect subj.",
+    "examples": [
+      { "es": "Si hubieras estudiado más, habrías aprobado.", "en": "If you had studied more, you would have passed." },
+      { "es": "Ojalá hubiera llegado antes.", "en": "I wish I had arrived earlier. (regret)" },
+      { "es": "Esperaba que hubieran terminado antes.", "en": "I had hoped they would have finished sooner." }
+    ]
+  },
+  {
+    "id": "c2-g2", "level": "c2", "category": "Subjunctive",
+    "title": "Alternancia indicativo / subjuntivo con 'aunque'",
+    "rule": "'Aunque' + indicative = conceding a known fact ('even though'). 'Aunque' + subjunctive = hypothetical or not yet confirmed ('even if'). The choice changes the speaker's epistemic stance.",
+    "examples": [
+      { "es": "Aunque está lloviendo, salgo. (fact — indic.)", "en": "Even though it's raining (I know it is), I'm going out." },
+      { "es": "Aunque llueva, salgo. (hypothetical — subj.)", "en": "Even if it rains (I don't know yet), I'm going out." },
+      { "es": "Aunque sea difícil, lo intentaremos.", "en": "Even if it's difficult, we will try." }
+    ]
+  },
+  {
+    "id": "c2-g3", "level": "c2", "category": "Style & Register",
+    "title": "El gerundio — usos avanzados y errores comunes",
+    "rule": "The gerund describes simultaneous or prior action. Errors to avoid: (1) gerundio copulativo — using gerund for a result clause (*Cayó rompiéndose la pierna → y se rompió la pierna), (2) gerundio del boletín — modifying a noun as a relative clause (*una ley regulando → que regula).",
+    "examples": [
+      { "es": "Correcto: Llegó corriendo. / Incorrecto: *Llegó cayéndose y rompiéndose la pierna.", "en": "Correct: He arrived running. / Wrong: He arrived falling and breaking his leg (should be: and broke his leg)." },
+      { "es": "Incorrecto: *El ministro firmando el documento → que firmó el documento", "en": "Wrong: *The minister signing the document → who signed the document" },
+      { "es": "Correcto: Habiendo dicho eso, procedamos. (prior action = participio compuesto)", "en": "Correct: Having said that, let us proceed." }
+    ]
+  },
+  {
+    "id": "c2-g4", "level": "c2", "category": "Style & Register",
+    "title": "Modalidad epistémica",
+    "rule": "Epistemic modality expresses degree of certainty: (1) future/conditional of probability (tendrá 40 años), (2) modal adverbs + subj. (quizás sea, acaso venga), (3) conditional of rumour (el presidente estaría negociando), (4) deber de + infinitive (must be doing).",
+    "examples": [
+      { "es": "Tendrá unos cuarenta años. (estimation)", "en": "He must be about forty. (future of probability)" },
+      { "es": "El gobierno estaría considerando medidas. (unconfirmed)", "en": "The government would reportedly be considering measures." },
+      { "es": "Quizás sea mejor esperar. (uncertainty + subj.)", "en": "Maybe it's better to wait." }
+    ]
+  },
+  {
+    "id": "c2-g5", "level": "c2", "category": "Discourse Connectors",
+    "title": "Marcadores epistémicos y evidenciales",
+    "rule": "Speakers signal their relationship to information: evidentials (según parece, al parecer, por lo visto — apparently), doubt markers (si bien, a menos que), hedges (hasta cierto punto, en cierta medida), intensifiers (sin lugar a dudas, a todas luces).",
+    "examples": [
+      { "es": "Al parecer, habrá elecciones anticipadas.", "en": "Apparently, there will be early elections." },
+      { "es": "Si bien los datos son prometedores, conviene ser cautelosos.", "en": "While the data are promising, it is advisable to be cautious." },
+      { "es": "A todas luces, la medida fue un fracaso.", "en": "By any measure, the policy was a failure." }
+    ]
+  },
+  {
+    "id": "c2-g6", "level": "c2", "category": "Discourse Connectors",
+    "title": "Estructuras concesivas avanzadas",
+    "rule": "Advanced concession: por más que / por mucho que (no matter how much), aun + gerund (even doing X), así + subjunctive (even if — archaic/formal), bien que (although — formal), pese a (que) (despite).",
+    "examples": [
+      { "es": "Por más que lo intentes, no lo lograrás.", "en": "No matter how hard you try, you won't manage it." },
+      { "es": "Aun sabiendo la verdad, no dijo nada.", "en": "Even knowing the truth, he said nothing." },
+      { "es": "Pese a sus esfuerzos, el proyecto fracasó.", "en": "Despite their efforts, the project failed." }
+    ]
+  },
+  {
+    "id": "c2-g7", "level": "c2", "category": "Style & Register",
+    "title": "Hipérbaton y énfasis",
+    "rule": "Spanish allows considerable word-order flexibility for emphasis and rhythm. Fronting the object or adjunct: 'Eso sí lo creo' (I DO believe that). Fronting complement: 'Muy contento estaba' (Very happy he was). Topic/comment structure: 'El libro, no lo he leído' (As for the book, I haven't read it).",
+    "examples": [
+      { "es": "Eso sí te lo aseguro. (emphatic)", "en": "That I can assure you. (fronted object for emphasis)" },
+      { "es": "El dinero, no lo tengo. (topic-comment)", "en": "Money, I don't have it. (topic-comment structure)" },
+      { "es": "Poco sabía yo de lo que vendría. (literary inversion)", "en": "Little did I know what was to come." }
+    ]
+  },
+  {
+    "id": "c2-g8", "level": "c2", "category": "Nouns & Articles",
+    "title": "Nominalización y sustantivación",
+    "rule": "Spanish can create noun phrases by: (1) el + infinitive = the act of (el beber, el caminar), (2) lo + adj./adverb = the abstract quality, (3) article + relative clause (el que, la que = the one who). Nominalization is a key feature of academic/formal Spanish.",
+    "examples": [
+      { "es": "El beber en exceso perjudica la salud.", "en": "Drinking in excess (= excessive drinking) harms health." },
+      { "es": "Lo sorprendente fue la reacción de la audiencia.", "en": "The surprising thing was the audience's reaction." },
+      { "es": "Los que lleguen tarde no podrán entrar.", "en": "Those who arrive late will not be able to enter." }
+    ]
+  },
+  {
+    "id": "c2-g9", "level": "c2", "category": "Verbal Periphrases",
+    "title": "Perífrasis modales avanzadas",
+    "rule": "Modal periphrases convey necessity, permission, ability, or supposition: deber + inf. (obligation), deber de + inf. (supposition/must be), haber de + inf. (formal obligation/expectation), tener que + inf. (necessity), poder + inf. (possibility/permission).",
+    "examples": [
+      { "es": "Deben entregar el informe hoy. (obligation)", "en": "They must hand in the report today." },
+      { "es": "Debe de estar cansado. (supposition — must be)", "en": "He must be tired. (= I suppose he is)" },
+      { "es": "Hemos de tener en cuenta todos los factores. (formal obligation)", "en": "We must take all factors into account. (formal/written)" }
+    ]
+  },
+  {
+    "id": "c2-g10", "level": "c2", "category": "Style & Register",
+    "title": "El discurso indirecto libre",
+    "rule": "Free indirect discourse blends third-person narration with a character's voice and perspective, without quotation marks or reporting verbs. Creates immediacy and irony in literary and journalistic prose. Tense, pronouns and deixis shift but thought is reproduced.",
+    "examples": [
+      { "es": "Ella entró a la reunión. ¿Para qué habría venido? Todo había sido un error.", "en": "She entered the meeting. Why on earth had he come? It had all been a mistake. (narrator channels character's thoughts)" },
+      { "es": "Lo pensó detenidamente. No, no iba a ceder. Eso nunca.", "en": "He thought carefully. No, he was not going to give in. Never. (free indirect thought)" },
+      { "es": "El plan era perfecto. Nada podía salir mal.", "en": "The plan was perfect. Nothing could go wrong. (ironic — we know it will)" }
+    ]
+  },
+  {
+    "id": "c2-g11", "level": "c2", "category": "Pronouns",
+    "title": "Construcciones con 'se' — taxonomía completa",
+    "rule": "Se has six distinct functions: (1) reflexive (se lava), (2) reciprocal (se quieren), (3) passive (se vende), (4) impersonal (se dice que), (5) dative of ethical interest (se me olvidó), (6) aspectual change-of-state (se durmió, se murió). Context and verb type determine which se it is.",
+    "examples": [
+      { "es": "Se me olvidó el paraguas. (dative of interest — involuntary)", "en": "I forgot the umbrella. (dative: implies I didn't mean to)" },
+      { "es": "Se durmió en el metro. (aspectual — change of state)", "en": "He fell asleep on the metro. (se marks the ingressive change)" },
+      { "es": "Se habla español en veinte países. (impersonal)", "en": "Spanish is spoken in twenty countries." }
+    ]
+  },
+  {
+    "id": "c2-g12", "level": "c2", "category": "Pronunciation & Alphabet",
+    "title": "Variación fonética en el español latinoamericano",
+    "rule": "Key LATAM phonetic features: (1) seseo — /s/ for both 'c' before e/i and 'z' (no /θ/), (2) yeísmo — 'll' and 'y' merge into /ʝ/ or /ʃ/ (Argentina/Uruguay: 'sho'/'zho'), (3) final -s aspiration or deletion (es→ eh/ø), (4) neutralization of -r and -l in coda position (Puerto Rico, Caribbean).",
+    "examples": [
+      { "es": "Seseo: 'cereza' → /serˈesa/ (LATAM) vs /θeˈreθa/ (Castilian)", "en": "All regions of LATAM pronounce c/z as /s/" },
+      { "es": "Rioplatense yeísmo: 'yo' → /ʃo/ or /ʒo/", "en": "In Argentina/Uruguay, 'yo' sounds like 'zho' or 'sho'" },
+      { "es": "Caribeño: 'estos' → 'ehtoh' (aspirated/deleted s)", "en": "In the Caribbean, final -s is often aspirated or dropped" }
+    ]
+  }
+]

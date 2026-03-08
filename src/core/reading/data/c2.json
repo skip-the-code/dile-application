@@ -1,0 +1,42 @@
+[
+  {
+    "id": "c2-1", "level": "c2", "topic": "philosophy",
+    "title": "El lenguaje como horizonte del mundo",
+    "text": "La tesis de Wittgenstein —'los límites de mi lenguaje son los límites de mi mundo'— cobra una dimensión inquietante cuando se examina a través del prisma de la extinción lingüística. Se estima que el mundo perderá la mitad de sus aproximadamente siete mil lenguas a lo largo del presente siglo. Con cada lengua que desaparece, se extingue también una forma singular de categorizar la realidad, un conjunto de metáforas irrecuperables y, en muchos casos, conocimientos ecológicos y medicinales acumulados durante milenios. La pérdida no es meramente simbólica: es una amputación epistémica de consecuencias incalculables para el acervo cognitivo de la humanidad.",
+    "questions": [
+      { "q": "¿Qué implica la extinción de una lengua según el texto?", "options": ["Solo la pérdida de una forma de comunicación oral", "La pérdida de una forma de categorizar la realidad, metáforas y conocimientos acumulados", "Un empobrecimiento del vocabulario en las lenguas sobrevivientes", "La desaparición de una cultura únicamente en su dimensión artística"], "correct": 1 },
+      { "q": "¿Cómo califica el texto la pérdida de una lengua?", "options": ["Como un proceso natural e inevitable", "Como una pérdida meramente simbólica", "Como una amputación epistémica de consecuencias incalculables", "Como un fenómeno que afecta solo a las comunidades hablantes"], "correct": 2 },
+      { "q": "¿Qué idea de Wittgenstein invoca el texto?", "options": ["Que el pensamiento es independiente del lenguaje", "Que los límites del lenguaje son los límites del mundo", "Que las lenguas evolucionan hacia formas más complejas", "Que la lógica es el fundamento de todo lenguaje"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "c2-2", "level": "c2", "topic": "society",
+    "title": "La ironía de la transparencia",
+    "text": "Vivimos en la era de la transparencia radical: nunca antes la ciudadanía había tenido acceso a tanta información sobre el funcionamiento de las instituciones, y sin embargo, los índices de desconfianza institucional alcanzan cotas históricas. Este aparente contrasentido se explica, en parte, por lo que el filósofo surcoreano Byung-Chul Han denomina la 'sociedad de la transparencia': un régimen en el que la sobreabundancia de información genera, paradójicamente, opacidad cognitiva. El exceso de datos dificulta la distinción entre lo relevante y lo trivial, erosiona la capacidad de juicio crítico y, en última instancia, favorece la proliferación de relatos simplificados —cuando no directamente falsos— que llenan el vacío interpretativo.",
+    "questions": [
+      { "q": "¿Qué paradoja central describe el texto?", "options": ["Que la transparencia total hace invisibles a los ciudadanos", "Que más información disponible coincide con más desconfianza institucional", "Que los filósofos tienen mayor acceso a la información que los políticos", "Que la tecnología reduce la calidad del periodismo"], "correct": 1 },
+      { "q": "¿Qué efecto tiene la sobreabundancia de información según el texto?", "options": ["Mayor capacidad de juicio crítico en la ciudadanía", "Opacidad cognitiva y dificultad para distinguir lo relevante", "Más confianza en las instituciones democráticas", "Una mayor participación ciudadana en la política"], "correct": 1 },
+      { "q": "¿Qué consecuencia final menciona el texto sobre el exceso de información?", "options": ["El fin de los medios de comunicación tradicionales", "La proliferación de relatos simplificados o falsos", "Una mayor exigencia de rigor en el debate público", "El surgimiento de nuevas instituciones más transparentes"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "c2-3", "level": "c2", "topic": "philosophy",
+    "title": "La ética del cuidado y el altruismo efectivo",
+    "text": "Dos corrientes filosóficas contemporáneas ofrecen respuestas divergentes a la pregunta de cómo debemos ayudar a los demás. La 'ética del cuidado', desarrollada por Carol Gilligan y Nel Noddings, sostiene que la moralidad surge de relaciones particulares y contextuales: debemos priorizar a quienes están cerca de nosotros, con quienes mantenemos vínculos afectivos. Por su parte, el 'altruismo efectivo', impulsado por figuras como Peter Singer, propone que las obligaciones morales no reconocen fronteras geográficas ni afectivas: debemos maximizar el bien total, priorizando las causas donde nuestro impacto sea mayor, independientemente de la cercanía con el beneficiario.",
+    "questions": [
+      { "q": "¿Cuál es el principio central de la ética del cuidado?", "options": ["Maximizar el bien total a nivel global", "Priorizar relaciones particulares y contextuales cercanas", "Distribuir los recursos de forma igualitaria entre todos", "Aplicar reglas morales universales sin excepción"], "correct": 1 },
+      { "q": "¿Qué propone el altruismo efectivo según el texto?", "options": ["Priorizar a la familia y los amigos", "Maximizar el bien total sin importar la cercanía", "Crear organismos internacionales de redistribución", "Rechazar toda forma de caridad no organizada"], "correct": 1 },
+      { "q": "¿Cuál es la diferencia fundamental entre ambas corrientes?", "options": ["El papel de las emociones vs. la razón pura", "La moralidad como relación contextual vs. como cálculo global del bien", "La importancia del dinero en la acción moral", "El enfoque en individuos vs. en instituciones"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "c2-4", "level": "c2", "topic": "language",
+    "title": "El español en los Estados Unidos",
+    "text": "Con aproximadamente 43 millones de hablantes nativos y otros 13 millones bilingües, los Estados Unidos albergan la segunda comunidad hispanohablante más grande del mundo, apenas detrás de México. Sin embargo, la trayectoria del español en ese país es compleja: investigaciones sociolingüísticas muestran que, salvo excepciones, las familias inmigrantes tienden a perder el español en la tercera generación, un fenómeno conocido como 'cambio intergeneracional de lengua'. Frente a esto, se observa una paradoja: mientras la lengua de herencia retrocede en los hogares, el español como segunda lengua crece de forma sostenida entre hablantes angloparlantes, impulsado por su valor económico y cultural en el mercado global.",
+    "questions": [
+      { "q": "¿Qué posición ocupa EEUU entre los países con más hispanohablantes?", "options": ["Primera, delante de México", "Segunda, detrás de México", "Tercera, detrás de México y Colombia", "Cuarta, detrás de México, Colombia y Argentina"], "correct": 1 },
+      { "q": "¿Qué es el 'cambio intergeneracional de lengua' según el texto?", "options": ["La evolución natural del español en contacto con el inglés", "La tendencia de familias inmigrantes a perder el español en la tercera generación", "El proceso por el que el inglés adopta palabras del español", "La enseñanza del español en escuelas públicas estadounidenses"], "correct": 1 },
+      { "q": "¿Qué paradoja describe el texto?", "options": ["Que el español crece en México pero decrece en EEUU", "Que el español de herencia retrocede mientras el español como segunda lengua crece", "Que los angloparlantes aprenden más rápido que los hijos de inmigrantes", "Que el español escrito se mantiene pero el oral desaparece"], "correct": 1 }
+    ]
+  }
+]

@@ -1,0 +1,241 @@
+[
+  {
+    "id": "a1-g1", "level": "a1", "category": "Pronunciation & Alphabet",
+    "title": "El alfabeto español",
+    "rule": "The Spanish alphabet has 27 letters, including ñ. Key sounds: 'h' is always silent, 'll' and 'y' often sound alike (yeísmo in Latin America), 'j' is a strong guttural sound like clearing your throat, 'v' sounds like 'b', and 'rr' is a rolled trill.",
+    "explanation": "Unlike English, Spanish pronunciation is highly regular — once you know the rules, you can read any word. The five vowels (a, e, i, o, u) always make the same sound regardless of position. Consonants like 'c' and 'g' change sound before different vowels: 'c' + a/o/u = /k/, but 'c' + e/i = /s/. 'g' + a/o/u = /g/, but 'g' + e/i = /h/ (like jirafa). This regularity makes Spanish one of the easier languages to learn to read aloud.",
+    "examples": [
+      { "es": "hola → /ola/ (la h es muda)", "en": "hello — the 'h' is completely silent" },
+      { "es": "joven → /hoben/ — the 'j' is like a strong English 'h'", "en": "young — sounds like 'hoben'" },
+      { "es": "carro vs. caro — double 'r' is trilled, single 'r' is a tap", "en": "car (trilled) vs. expensive (light tap)" }
+    ],
+    "exercises": [
+      { "type": "choose", "prompt": "How is the letter 'h' pronounced in Spanish?", "choices": ["Like English 'h'", "Silent", "Like Spanish 'j'", "Like 'ch'"], "answer": "Silent" },
+      { "type": "choose", "prompt": "Which word has a trilled 'rr' sound?", "choices": ["pero", "para", "carro", "hora"], "answer": "carro" },
+      { "type": "fill", "prompt": "The Spanish word 'hola' is pronounced as: ___ (write the sound without the h)", "answer": "ola" }
+    ]
+  },
+  {
+    "id": "a1-g2", "level": "a1", "category": "Pronunciation & Alphabet",
+    "title": "Acento ortográfico",
+    "rule": "Written accents (tildes) mark which syllable to stress. 'Agudas' (stress on last syllable) use accents only when ending in vowel/n/s. 'Graves' (stress on second-to-last) never need accents unless they break the rule. 'Esdrújulas' (stress on third-to-last) always need accents. Question/exclamation words always carry a tilde: qué, cómo, cuándo, dónde.",
+    "explanation": "The tilde is not just decorative — it changes meaning! 'El' (the) vs 'él' (he), 'si' (if) vs 'sí' (yes), 'tu' (your) vs 'tú' (you). In questions and exclamations, words like 'qué', 'cómo', 'cuándo', 'dónde', 'quién', 'cuánto', 'cuál' always have tildes. In statements, the same words without accents are conjunctions or relative pronouns (que, como, cuando).",
+    "examples": [
+      { "es": "café, mamá, adiós — stressed on last syllable, end in vowel or s", "en": "coffee, mum, goodbye — all agudas needing accents" },
+      { "es": "teléfono, música, rápido — esdrújulas always written with accent", "en": "telephone, music, fast — stress on 3rd-to-last, always written" },
+      { "es": "¿Cómo te llamas? (question) vs. Lo hago como quiero (statement)", "en": "What's your name? (tilde) vs. I do it as I want (no tilde)" }
+    ],
+    "exercises": [
+      { "type": "choose", "prompt": "Which word needs a written accent?", "choices": ["libro", "café", "casa", "tren"], "answer": "café" },
+      { "type": "choose", "prompt": "¿___ hora es? — Which word goes in the blank?", "choices": ["Que", "Qué", "que", "cual"], "answer": "Qué" },
+      { "type": "fill", "prompt": "Write the Spanish word for 'telephone' (with correct accent): tel___fono", "answer": "teléfono", "hint": "The stress falls on the 3rd-to-last syllable" }
+    ]
+  },
+  {
+    "id": "a1-g3", "level": "a1", "category": "Nouns & Articles",
+    "title": "Artículos definidos e indefinidos",
+    "rule": "Definite articles (the): el (m. sg.), la (f. sg.), los (m. pl.), las (f. pl.). Indefinite articles (a/an/some): un, una, unos, unas. The neuter 'lo' combines with adjectives for abstract ideas: lo bueno = the good thing.",
+    "explanation": "Every Spanish noun has grammatical gender — masculine or feminine — and articles must agree. Use definite articles (el/la) when referring to something specific or previously mentioned. Use indefinite articles (un/una) when introducing something new or non-specific. Note: 'el' is used before feminine nouns starting with stressed 'a' (el agua, el águila) to avoid awkward sound — but adjectives still use feminine form: el agua fría.",
+    "examples": [
+      { "es": "el libro / la mesa / los libros / las mesas", "en": "the book / the table / the books / the tables" },
+      { "es": "un café / una manzana / unos zapatos / unas llaves", "en": "a coffee / an apple / some shoes / some keys" },
+      { "es": "el agua fría (f. noun, 'el' before stressed 'a')", "en": "the cold water — feminine noun but uses 'el' for pronunciation" }
+    ],
+    "exercises": [
+      { "type": "choose", "prompt": "What is the correct article for 'libro' (book)?", "choices": ["la", "el", "los", "una"], "answer": "el" },
+      { "type": "fill", "prompt": "Complete: ___ mesa está sucia. (the table is dirty)", "answer": "La", "hint": "mesa is feminine" },
+      { "type": "choose", "prompt": "Which is correct: 'un' or 'una' for 'manzana' (apple)?", "choices": ["un manzana", "una manzana", "el manzana", "la manzana"], "answer": "una manzana" },
+      { "type": "fill", "prompt": "Complete: Tengo ___ amigos en Colombia. (I have some friends — plural)", "answer": "unos" }
+    ]
+  },
+  {
+    "id": "a1-g4", "level": "a1", "category": "Nouns & Articles",
+    "title": "Género de los sustantivos",
+    "rule": "Most nouns ending in -o are masculine; most ending in -a are feminine. Common exceptions: el problema, el día, el mapa, el programa (m.); la mano, la foto, la radio (f.). Nouns ending in -ión are usually feminine; -or usually masculine.",
+    "explanation": "Gender in Spanish does not always follow logic — it must be memorized with each noun. The best strategy is always to learn the article with the noun: not just 'libro' but 'el libro'. Some patterns help: professions often have both forms (el médico / la médica), and some nouns change meaning by gender (el capital = financial capital; la capital = the capital city; el policía = policeman; la policía = the police force).",
+    "examples": [
+      { "es": "el libro (m), la mesa (f), el mapa (m) — exception to -a rule", "en": "the book, the table, the map — map ends in -a but is masculine" },
+      { "es": "la canción (f), la situación (f) — -ión is almost always feminine", "en": "the song, the situation — -ión endings are feminine" },
+      { "es": "el capital (money) vs. la capital (city)", "en": "capital (financial) vs. capital city — same word, different gender = different meaning" }
+    ],
+    "exercises": [
+      { "type": "choose", "prompt": "What gender is 'el problema'?", "choices": ["Masculine", "Feminine", "Neuter", "It changes"], "answer": "Masculine" },
+      { "type": "choose", "prompt": "La canción is feminine because it ends in:", "choices": ["-a", "-ón / -ión", "-e", "-n"], "answer": "-ón / -ión" },
+      { "type": "fill", "prompt": "Write the correct article: ___ mano (hand — feminine exception)", "answer": "la" },
+      { "type": "choose", "prompt": "Which word is feminine?", "choices": ["el mapa", "el día", "la foto", "el problema"], "answer": "la foto" }
+    ]
+  },
+  {
+    "id": "a1-g5", "level": "a1", "category": "Nouns & Articles",
+    "title": "Plural de los sustantivos",
+    "rule": "Add -s to words ending in a vowel. Add -es to words ending in a consonant. Words ending in -z change to -ces. Words ending in an unstressed syllable with -s don't change (el/los lunes).",
+    "explanation": "Forming plurals is straightforward once you know the three main rules. For words ending in -ión, the accent is dropped in the plural (la canción → las canciones). For words with a written accent on the last syllable, the accent may also change or be removed in the plural (el francés → los franceses). Days of the week ending in -s (lunes, martes, miércoles, jueves, viernes) don't change in the plural.",
+    "examples": [
+      { "es": "casa → casas / café → cafés / menú → menús", "en": "house→houses / coffee→coffees / menu→menus (+s after vowel)" },
+      { "es": "ciudad → ciudades / árbol → árboles / hotel → hoteles", "en": "city→cities / tree→trees / hotel→hotels (+es after consonant)" },
+      { "es": "lápiz → lápices / vez → veces / voz → voces", "en": "pencil→pencils / time→times / voice→voices (-z → -ces)" }
+    ],
+    "exercises": [
+      { "type": "fill", "prompt": "What is the plural of 'ciudad' (city)?", "answer": "ciudades", "hint": "Ends in consonant, add -es" },
+      { "type": "fill", "prompt": "What is the plural of 'lápiz' (pencil)?", "answer": "lápices", "hint": "-z changes to -ces" },
+      { "type": "fill", "prompt": "What is the plural of 'café'?", "answer": "cafés", "hint": "Ends in vowel, add -s" },
+      { "type": "choose", "prompt": "What is the plural of 'el lunes' (Monday)?", "choices": ["luneses", "lunes", "lunos", "luness"], "answer": "lunes" }
+    ]
+  },
+  {
+    "id": "a1-g6", "level": "a1", "category": "Ser & Estar",
+    "title": "Ser — usos esenciales",
+    "rule": "Ser is used for: permanent identity (name, nationality, profession, origin), inherent characteristics (personality, physical appearance), material/composition, time and dates, possession, and passive constructions.",
+    "explanation": "Think of 'ser' as describing what something fundamentally IS — its core identity. Key memory trick: DOCTOR (Description, Occupation, Characteristic, Time, Origin, Relationship) — when describing these categories, use ser. Ser is conjugated: soy, eres, es, somos, son. In Latin America, 'usted' uses 'es' (same as él/ella).",
+    "examples": [
+      { "es": "Yo soy de Colombia. Soy estudiante. Soy amable.", "en": "I'm from Colombia. I'm a student. I'm kind. (origin, profession, trait)" },
+      { "es": "La mesa es de madera. Son las tres de la tarde.", "en": "The table is made of wood. It's three in the afternoon. (material, time)" },
+      { "es": "Ella es inteligente y muy trabajadora.", "en": "She is intelligent and very hardworking. (inherent qualities)" }
+    ],
+    "exercises": [
+      { "type": "conjugate", "prompt": "Conjugate 'ser' for 'yo': Yo ___ de Bogotá.", "answer": "soy" },
+      { "type": "conjugate", "prompt": "Conjugate 'ser' for 'ellos': Ellos ___ estudiantes.", "answer": "son" },
+      { "type": "choose", "prompt": "Which sentence correctly uses 'ser'?", "choices": ["El libro es en la mesa.", "Son las cinco.", "Estoy de Colombia.", "La mesa es sucia hoy."], "answer": "Son las cinco." },
+      { "type": "conjugate", "prompt": "Conjugate 'ser' for 'nosotros': Nosotros ___ amigos.", "answer": "somos" }
+    ]
+  },
+  {
+    "id": "a1-g7", "level": "a1", "category": "Ser & Estar",
+    "title": "Estar — usos esenciales",
+    "rule": "Estar is used for: location of people/objects (but NOT events), temporary states (health, mood, condition), ongoing actions (estar + gerund = progressive), and results of a process.",
+    "explanation": "Think of 'estar' as describing current STATE or POSITION — things that can change. Memory trick: PLACE (Position, Location, Action, Condition, Emotion). Estar conjugation: estoy, estás, está, estamos, están. Important: events use 'ser' for location ('La fiesta es en mi casa') but people and objects use 'estar' ('Yo estoy en la fiesta'). The progressive tense 'estoy hablando' (I am speaking) always uses estar.",
+    "examples": [
+      { "es": "El libro está en la mesa. Estoy en Medellín.", "en": "The book is on the table. I'm in Medellín. (location of objects/people)" },
+      { "es": "Estoy cansado / triste / enfermo / bien.", "en": "I am tired / sad / sick / fine. (temporary states)" },
+      { "es": "Estamos estudiando español ahora mismo.", "en": "We are studying Spanish right now. (ongoing action = estar + gerund)" }
+    ],
+    "exercises": [
+      { "type": "conjugate", "prompt": "Conjugate 'estar' for 'yo': Yo ___ en casa.", "answer": "estoy" },
+      { "type": "conjugate", "prompt": "Conjugate 'estar' for 'ella': Ella ___ muy cansada.", "answer": "está" },
+      { "type": "choose", "prompt": "Which correctly uses 'estar'?", "choices": ["Ella está colombiana.", "El libro está en la mesa.", "Están las cinco.", "El evento está en el parque."], "answer": "El libro está en la mesa." },
+      { "type": "fill", "prompt": "¿Cómo ___ tú? — Bien, gracias. (asking about health/mood)", "answer": "estás" }
+    ]
+  },
+  {
+    "id": "a1-g8", "level": "a1", "category": "Ser & Estar",
+    "title": "Ser vs Estar — cambio de significado",
+    "rule": "Some adjectives change meaning depending on whether used with ser or estar. Ser = inherent, permanent quality. Estar = current, temporary state. Key pairs: aburrido, listo, malo, bueno, rico, seguro, vivo, muerto.",
+    "explanation": "This is one of the most subtle aspects of Spanish. The same adjective can describe a personality trait (ser) or a current state (estar). 'Es aburrido' = he is a boring person (that's who he is). 'Está aburrido' = he is bored right now (currently feeling that way). 'Es malo' = he's a bad person. 'Está malo' = he's sick/unwell. 'Es listo' = he's clever. 'Está listo' = he's ready. 'Es rico' = it's delicious (inherent quality). 'Está rico' = it tastes great right now.",
+    "examples": [
+      { "es": "Él es aburrido. (boring personality) / Él está aburrido. (feeling bored now)", "en": "He's a boring person vs. He's bored right now" },
+      { "es": "Eres listo. (you're smart) / ¿Estás listo? (are you ready?)", "en": "You're clever vs. Are you ready?" },
+      { "es": "La sopa es rica. (delicious in general) / ¡Está muy rica! (tastes great now!)", "en": "The soup is delicious (in general) vs. It tastes amazing right now!" }
+    ],
+    "exercises": [
+      { "type": "choose", "prompt": "Él ___ aburrido — meaning he is a boring person.", "choices": ["está", "es", "son", "están"], "answer": "es" },
+      { "type": "choose", "prompt": "¿Ya ___ listo para salir? (Are you ready to go?)", "choices": ["eres", "son", "estás", "somos"], "answer": "estás" },
+      { "type": "choose", "prompt": "La comida ___ muy rica hoy. (The food tastes great today — temporary)", "choices": ["es", "son", "está", "estamos"], "answer": "está" },
+      { "type": "translate", "prompt": "Translate: She is sick (temporary condition).", "answer": "Ella está enferma" }
+    ]
+  },
+  {
+    "id": "a1-g9", "level": "a1", "category": "Present Tense",
+    "title": "Presente — verbos regulares -AR",
+    "rule": "For -AR verbs, drop -ar and add: -o (yo), -as (tú), -a (él/ella/usted), -amos (nosotros), -an (ellos/ustedes). Latin America does not use vosotros.",
+    "explanation": "Regular -AR verbs are the largest group in Spanish and the most important to master first. Common -AR verbs: hablar (speak), trabajar (work), estudiar (study), caminar (walk), escuchar (listen), llamar (call), comprar (buy), cocinar (cook), mirar (watch), viajar (travel). The yo form (-o) never changes for regular verbs. The nosotros form (-amos) is the same in present, future (sometimes), and preterite — context determines meaning.",
+    "examples": [
+      { "es": "yo hablo / tú hablas / él habla / nosotros hablamos / ustedes hablan", "en": "I speak / you speak / he speaks / we speak / you all speak" },
+      { "es": "Ella trabaja en un hospital grande.", "en": "She works in a large hospital." },
+      { "es": "¿Estudias español todos los días?", "en": "Do you study Spanish every day?" }
+    ],
+    "exercises": [
+      { "type": "conjugate", "prompt": "Conjugate 'hablar' for 'tú': Tú ___ muy rápido.", "answer": "hablas" },
+      { "type": "conjugate", "prompt": "Conjugate 'trabajar' for 'ella': Ella ___ en un banco.", "answer": "trabaja" },
+      { "type": "conjugate", "prompt": "Conjugate 'estudiar' for 'nosotros': Nosotros ___ cada día.", "answer": "estudiamos" },
+      { "type": "conjugate", "prompt": "Conjugate 'caminar' for 'ustedes': Ustedes ___ mucho.", "answer": "caminan" },
+      { "type": "fill", "prompt": "Yo ___ (escuchar) música todos los días.", "answer": "escucho" }
+    ]
+  },
+  {
+    "id": "a1-g10", "level": "a1", "category": "Present Tense",
+    "title": "Presente — verbos regulares -ER e -IR",
+    "rule": "-ER endings: -o, -es, -e, -emos, -en. -IR endings: -o, -es, -e, -imos, -en. Key difference: nosotros form is -emos (-ER) vs -imos (-IR).",
+    "explanation": "Common -ER verbs: comer (eat), beber (drink), leer (read), correr (run), vender (sell), comprender (understand), aprender (learn), creer (believe). Common -IR verbs: vivir (live), escribir (write), abrir (open), decidir (decide), partir (leave), recibir (receive), subir (go up), permitir (allow). The only difference between -ER and -IR in the present tense is the nosotros form. All other forms are identical. Remember: for -IR verbs, nosotros = -imos.",
+    "examples": [
+      { "es": "como, comes, come, comemos, comen — comer (to eat)", "en": "I eat, you eat, he eats, we eat, they eat" },
+      { "es": "vivo, vives, vive, vivimos, viven — vivir (to live)", "en": "I live, you live, he lives, we live, they live" },
+      { "es": "¿Dónde vives? — Vivo en Medellín. / Comemos a las doce.", "en": "Where do you live? — I live in Medellín. / We eat at noon." }
+    ],
+    "exercises": [
+      { "type": "conjugate", "prompt": "Conjugate 'comer' for 'yo': Yo ___ mucha fruta.", "answer": "como" },
+      { "type": "conjugate", "prompt": "Conjugate 'vivir' for 'nosotros': Nosotros ___ cerca del parque.", "answer": "vivimos" },
+      { "type": "conjugate", "prompt": "Conjugate 'leer' for 'tú': Tú ___ muchos libros.", "answer": "lees" },
+      { "type": "fill", "prompt": "Ella ___ (beber) café todas las mañanas.", "answer": "bebe" },
+      { "type": "choose", "prompt": "Ustedes ___ inglés y español. (aprender)", "choices": ["aprenden", "aprendemos", "aprende", "aprendéis"], "answer": "aprenden" }
+    ]
+  },
+  {
+    "id": "a1-g11", "level": "a1", "category": "Irregular Verbs",
+    "title": "Verbos irregulares esenciales: ser, estar, tener, ir",
+    "rule": "These four verbs are completely irregular and must be memorized. Ser: soy, eres, es, somos, son. Estar: estoy, estás, está, estamos, están. Tener: tengo, tienes, tiene, tenemos, tienen. Ir: voy, vas, va, vamos, van.",
+    "explanation": "These four verbs are the most-used in Spanish and appear in almost every sentence. 'Tener' is used to express age (tengo 25 años), hunger (tengo hambre), and many idioms. 'Ir + a + infinitive' forms the most common future tense: voy a comer = I'm going to eat. 'Tener que + infinitive' expresses obligation: tengo que estudiar = I have to study. Mastering these four verbs unlocks enormous expressive power.",
+    "examples": [
+      { "es": "Tengo veinte años. / ¿Tienes hambre? — Sí, tengo mucha hambre.", "en": "I'm twenty years old. / Are you hungry? — Yes, I'm very hungry." },
+      { "es": "Voy al mercado. / Vamos a comer pizza esta noche.", "en": "I'm going to the market. / We're going to eat pizza tonight." },
+      { "es": "¿Cómo estás? — Estoy muy bien, gracias.", "en": "How are you? — I'm very well, thank you." }
+    ],
+    "exercises": [
+      { "type": "conjugate", "prompt": "Conjugate 'tener' for 'yo': Yo ___ tres hermanos.", "answer": "tengo" },
+      { "type": "conjugate", "prompt": "Conjugate 'ir' for 'nosotros': Nosotros ___ al supermercado.", "answer": "vamos" },
+      { "type": "conjugate", "prompt": "Conjugate 'tener' for 'ustedes': Ustedes ___ mucha paciencia.", "answer": "tienen" },
+      { "type": "fill", "prompt": "Yo ___ (ir) a estudiar mañana. (I'm going to study tomorrow)", "answer": "voy a" },
+      { "type": "fill", "prompt": "¿Cuántos años ___ (tener) tú?", "answer": "tienes" }
+    ]
+  },
+  {
+    "id": "a1-g12", "level": "a1", "category": "Pronouns",
+    "title": "Pronombres personales sujeto",
+    "rule": "Subject pronouns: yo (I), tú (you-informal), él/ella/usted (he/she/you-formal), nosotros/as (we), ellos/ellas/ustedes (they/you all). In Latin America, ustedes replaces vosotros for all plural 'you'. Vos is used in Argentina and parts of Colombia.",
+    "explanation": "Subject pronouns are often omitted in Spanish because verb endings already indicate who the subject is ('hablo' already means 'I speak'). Pronouns are used for emphasis, clarity, or contrast: 'Yo trabajo pero él no' (I work but he doesn't). 'Usted' (formal you) uses the same verb forms as él/ella. In Colombia, you'll hear both 'tú' and 'usted' — Colombians sometimes use 'usted' even with family and friends as a term of affection, especially in Medellín and Bogotá.",
+    "examples": [
+      { "es": "Yo soy Tim. Tú eres mi amigo. (emphasis on who)", "en": "I am Tim. You are my friend. (pronouns add emphasis)" },
+      { "es": "Ustedes son muy amables. (Latin America for 'you all')", "en": "You are all very kind." },
+      { "es": "Ella trabaja; él estudia. (contrast between subjects)", "en": "She works; he studies. (contrast requires pronouns)" }
+    ],
+    "exercises": [
+      { "type": "choose", "prompt": "In Latin America, 'vosotros' is replaced by:", "choices": ["tú", "él", "ustedes", "nosotros"], "answer": "ustedes" },
+      { "type": "fill", "prompt": "___ soy de Colombia. (I am from Colombia — use pronoun)", "answer": "Yo" },
+      { "type": "choose", "prompt": "Which pronoun uses the same verb form as 'él'?", "choices": ["yo", "tú", "usted", "nosotros"], "answer": "usted" },
+      { "type": "translate", "prompt": "Translate: You all are very kind. (Latin American Spanish)", "answer": "Ustedes son muy amables" }
+    ]
+  },
+  {
+    "id": "a1-g13", "level": "a1", "category": "Question Words",
+    "title": "Las palabras interrogativas",
+    "rule": "Question words always carry a written accent in questions and exclamations: qué (what), quién/quiénes (who), dónde (where), cuándo (when), cómo (how), por qué (why), cuánto/a/os/as (how much/many), cuál/cuáles (which).",
+    "explanation": "Question words in Spanish always need both opening (¿) and closing (?) punctuation marks. 'Por qué' (why — two words in questions) vs 'porque' (because — one word in answers). 'Qué' asks about things; 'cuál' asks which one from a group (¿Cuál es tu nombre? = Which/what is your name? — when choosing from identity). '¿Cómo?' can also mean 'I beg your pardon?' / 'What did you say?' in conversation.",
+    "examples": [
+      { "es": "¿Qué haces? / ¿Quién es él? / ¿Dónde vives?", "en": "What are you doing? / Who is he? / Where do you live?" },
+      { "es": "¿Por qué estudias español? — Porque me gusta.", "en": "Why do you study Spanish? — Because I like it. (por qué vs porque)" },
+      { "es": "¿Cuánto cuesta? / ¿Cuántos años tienes?", "en": "How much does it cost? / How old are you? (cuánto agrees in gender/number)" }
+    ],
+    "exercises": [
+      { "type": "fill", "prompt": "¿___ te llamas? (What is your name?)", "answer": "Cómo" },
+      { "type": "fill", "prompt": "¿___ vives? (Where do you live?)", "answer": "Dónde" },
+      { "type": "choose", "prompt": "¿___ estudias español? — Porque me gusta.", "choices": ["Cuándo", "Dónde", "Por qué", "Quién"], "answer": "Por qué" },
+      { "type": "fill", "prompt": "¿___ cuesta el libro? (How much does the book cost?)", "answer": "Cuánto" }
+    ]
+  },
+  {
+    "id": "a1-g14", "level": "a1", "category": "Numbers & Time",
+    "title": "Números y la hora",
+    "rule": "Numbers 1–20 must be memorized. 21–29 written as one word: veintiuno, veintidós... 30+ use y: treinta y uno. Time: Es la una (1:00), Son las dos/tres... (2:00+). Half: y media. Quarter past: y cuarto. Quarter to: menos cuarto.",
+    "explanation": "For time, use 'es' only for 1:00 (Es la una) and use 'son' for all other hours (Son las dos, son las doce). 'De la mañana' (a.m.), 'de la tarde' (p.m. until ~8pm), 'de la noche' (evening/night). Minutes: 'Son las tres y veinte' (3:20), 'Son las cuatro menos diez' (3:50 — ten to four). 24-hour clock is common in schedules: el tren sale a las quince horas = the train leaves at 3pm. Numbers: uno becomes 'un' before masculine nouns and 'una' before feminine nouns.",
+    "examples": [
+      { "es": "Son las tres y media. / Es la una y cuarto.", "en": "It's half past three. / It's quarter past one." },
+      { "es": "Son las ocho menos cuarto de la noche.", "en": "It's quarter to eight in the evening (7:45pm)." },
+      { "es": "¿A qué hora es la reunión? — A las diez de la mañana.", "en": "What time is the meeting? — At ten in the morning." }
+    ],
+    "exercises": [
+      { "type": "translate", "prompt": "How do you say 'It's three thirty' (3:30)?", "answer": "Son las tres y media" },
+      { "type": "choose", "prompt": "How do you say 'It's 1:00'?", "choices": ["Son las una.", "Es la una.", "Son las uno.", "Es el uno."], "answer": "Es la una." },
+      { "type": "fill", "prompt": "Son las cinco ___ cuarto. (5:15 — quarter past five)", "answer": "y" },
+      { "type": "translate", "prompt": "How do you say 'It's quarter to four' (3:45)?", "answer": "Son las cuatro menos cuarto" }
+    ]
+  }
+]

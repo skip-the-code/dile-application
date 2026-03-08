@@ -1,0 +1,412 @@
+[
+  {
+    "id": "b1-g1",
+    "level": "b1",
+    "category": "Past Tenses",
+    "title": "Pretérito imperfecto",
+    "rule": "Describes habitual/repeated past actions, background states, or ongoing situations. -AR: -aba, -abas, -aba, -ábamos, -aban. -ER/-IR: -ía, -ías, -ía, -íamos, -ían. Only 3 irregular: ser (era), ir (iba), ver (veía).",
+    "examples": [
+      {
+        "es": "De niño, comía tamales todos los domingos.",
+        "en": "As a child, I used to eat tamales every Sunday."
+      },
+      {
+        "es": "Antes vivíamos en el centro de la ciudad.",
+        "en": "We used to live in the city centre."
+      },
+      {
+        "es": "Cuando era chico, no había internet.",
+        "en": "When I was a kid, there was no internet."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "conjugate",
+        "prompt": "Conjugate \"hablar\" (imperfecto) for \"yo\": Cuando era niño, yo ___ mucho.",
+        "answer": "hablaba"
+      },
+      {
+        "type": "conjugate",
+        "prompt": "Conjugate \"vivir\" (imperfecto) for \"nosotros\": Nosotros ___ en Bogotá.",
+        "answer": "vivíamos"
+      },
+      {
+        "type": "fill",
+        "prompt": "Ella ___ (ser) muy tímida de pequeña.",
+        "answer": "era"
+      }
+    ]
+  },
+  {
+    "id": "b1-g2",
+    "level": "b1",
+    "category": "Past Tenses",
+    "title": "Indefinido vs Imperfecto — contraste",
+    "rule": "Indefinido = completed foreground action (what happened). Imperfecto = background, description, ongoing state, or habit (what was happening / what used to be). They often appear together: imperfecto sets the scene, indefinido interrupts.",
+    "examples": [
+      {
+        "es": "Caminaba por la calle cuando vi a mi ex.",
+        "en": "I was walking (imp.) when I saw (pret.) my ex."
+      },
+      {
+        "es": "Era tarde, hacía frío y de repente sonó el teléfono.",
+        "en": "It was late, it was cold, and suddenly the phone rang."
+      },
+      {
+        "es": "Antes me gustaba el café, pero ahora prefiero el té.",
+        "en": "I used to like coffee, but now I prefer tea."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choose",
+        "prompt": "Ayer ___ (llover) cuando salí. — Which form is correct?",
+        "choices": [
+          "llovía",
+          "llovió",
+          "llueve",
+          "ha llovido"
+        ],
+        "answer": "llovía",
+        "hint": "Background ongoing action"
+      },
+      {
+        "type": "choose",
+        "prompt": "De repente, ___ (sonar) el teléfono. — Which form is correct?",
+        "choices": [
+          "sonaba",
+          "sonó",
+          "suena",
+          "sonará"
+        ],
+        "answer": "sonó",
+        "hint": "Sudden interrupting event"
+      },
+      {
+        "type": "translate",
+        "prompt": "Translate: I was reading (imperfect) when she arrived (preterite).",
+        "answer": "Estaba leyendo cuando ella llegó"
+      }
+    ]
+  },
+  {
+    "id": "b1-g3",
+    "level": "b1",
+    "category": "Reflexive Verbs",
+    "title": "Verbos reflexivos",
+    "rule": "Reflexive verbs use pronouns me, te, se, nos, se. They indicate the subject acts on itself. Many daily routine verbs are reflexive: levantarse, ducharse, vestirse, acostarse, sentirse, llamarse.",
+    "examples": [
+      {
+        "es": "Me levanto a las siete y me ducho enseguida.",
+        "en": "I get up at seven and shower right away."
+      },
+      {
+        "es": "Ella se siente muy bien hoy.",
+        "en": "She feels very well today."
+      },
+      {
+        "es": "Nos conocimos en Bogotá hace dos años.",
+        "en": "We met each other in Bogotá two years ago."
+      }
+    ]
+  },
+  {
+    "id": "b1-g4",
+    "level": "b1",
+    "category": "Reflexive Verbs",
+    "title": "Verbos recíprocos y reflexivos con cambio de significado",
+    "rule": "When used with nosotros/ellos, reflexive pronouns can express reciprocal action (each other). Some verbs change meaning when reflexive: ir (to go) → irse (to leave/go away), dormir → dormirse (to fall asleep), poner → ponerse (to put on / to become).",
+    "examples": [
+      {
+        "es": "Se quieren mucho. (ellos) — They love each other.",
+        "en": "They love each other a lot."
+      },
+      {
+        "es": "Me voy a casa. / Voy a casa. (nuance: irse implies departure)",
+        "en": "I'm leaving for home. / I'm going home."
+      },
+      {
+        "es": "Se puso nervioso antes del examen.",
+        "en": "He became nervous before the exam."
+      }
+    ]
+  },
+  {
+    "id": "b1-g5",
+    "level": "b1",
+    "category": "Future & Conditional",
+    "title": "Futuro simple",
+    "rule": "Add endings to the infinitive: -é, -ás, -á, -emos, -án. Irregular stems: tener→tendr-, hacer→har-, decir→dir-, poder→podr-, venir→vendr-, saber→sabr-, poner→pondr-, salir→saldr-, haber→habr-.",
+    "examples": [
+      {
+        "es": "Mañana hablaré con el director.",
+        "en": "Tomorrow I will speak with the director."
+      },
+      {
+        "es": "Tendremos una reunión a las diez.",
+        "en": "We will have a meeting at ten."
+      },
+      {
+        "es": "¿Qué harás este verano?",
+        "en": "What will you do this summer?"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "conjugate",
+        "prompt": "Conjugate \"hablar\" (futuro simple) for \"yo\": Yo ___ contigo mañana.",
+        "answer": "hablaré"
+      },
+      {
+        "type": "conjugate",
+        "prompt": "Conjugate \"tener\" (futuro irregular) for \"ella\": Ella ___ mucho éxito.",
+        "answer": "tendrá"
+      },
+      {
+        "type": "fill",
+        "prompt": "¿Cuándo ___ (poder) verte? (futuro, yo)",
+        "answer": "podré"
+      }
+    ]
+  },
+  {
+    "id": "b1-g6",
+    "level": "b1",
+    "category": "Future & Conditional",
+    "title": "Futuro de probabilidad",
+    "rule": "The future tense can express conjecture or probability about the present: 'must be / probably is'. The conditional expresses probability about the past.",
+    "examples": [
+      {
+        "es": "¿Dónde está Juan? — Estará en casa.",
+        "en": "Where is Juan? — He's probably at home. (present guess)"
+      },
+      {
+        "es": "Tendrá unos cuarenta años. (estimation)",
+        "en": "He must be about forty years old."
+      },
+      {
+        "es": "¿Adónde habrá ido? — No sé.",
+        "en": "Where could he have gone? — I don't know."
+      }
+    ]
+  },
+  {
+    "id": "b1-g7",
+    "level": "b1",
+    "category": "Prepositions",
+    "title": "Por vs Para — distinción clave",
+    "rule": "Por: reason/cause, duration, exchange, manner, on behalf of, movement through. Para: purpose/goal, recipient, deadline, destination, contrast with expectation, opinion.",
+    "examples": [
+      {
+        "es": "Estudio por placer. / Estudio para aprender. (reason vs goal)",
+        "en": "I study for pleasure. / I study in order to learn."
+      },
+      {
+        "es": "Caminé por el parque durante dos horas.",
+        "en": "I walked through the park for two hours."
+      },
+      {
+        "es": "Este regalo es para ti. / Para ser estudiante, habla muy bien.",
+        "en": "This gift is for you. / For a student, he speaks very well."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choose",
+        "prompt": "Compré flores ___ mi madre. (purpose: for my mother)",
+        "choices": [
+          "por",
+          "para",
+          "por / para"
+        ],
+        "answer": "para"
+      },
+      {
+        "type": "choose",
+        "prompt": "Gracias ___ todo. (because of / in exchange for)",
+        "choices": [
+          "por",
+          "para",
+          "de",
+          "a"
+        ],
+        "answer": "por"
+      },
+      {
+        "type": "fill",
+        "prompt": "Estudio español ___ hablar con mi familia colombiana. (purpose)",
+        "answer": "para"
+      }
+    ]
+  },
+  {
+    "id": "b1-g8",
+    "level": "b1",
+    "category": "Pronouns",
+    "title": "Pronombres relativos: que, quien, donde",
+    "rule": "'Que' is the most common relative pronoun (who/that/which) — used for people and things. 'Quien/quienes' is used for people after prepositions. 'Donde' for places. These connect clauses without repeating a noun.",
+    "examples": [
+      {
+        "es": "El libro que me prestaste es muy bueno.",
+        "en": "The book (that) you lent me is very good."
+      },
+      {
+        "es": "La persona con quien trabajo es muy amable.",
+        "en": "The person I work with is very kind."
+      },
+      {
+        "es": "El restaurante donde comemos siempre está lleno.",
+        "en": "The restaurant where we always eat is always full."
+      }
+    ]
+  },
+  {
+    "id": "b1-g9",
+    "level": "b1",
+    "category": "Pronouns",
+    "title": "Posesivos: tónicos y átonos",
+    "rule": "Short (unstressed) possessives before noun: mi, tu, su, nuestro, su. Long (stressed) possessives after noun or with ser: mío/a, tuyo/a, suyo/a, nuestro/a. Used to contrast or emphasize ownership.",
+    "examples": [
+      {
+        "es": "mi libro vs el libro mío / un amigo mío",
+        "en": "my book vs my book (emphatic) / a friend of mine"
+      },
+      {
+        "es": "¿Es tu bolígrafo? — No, el mío es azul.",
+        "en": "Is it your pen? — No, mine is blue."
+      },
+      {
+        "es": "Esta casa es nuestra.",
+        "en": "This house is ours."
+      }
+    ]
+  },
+  {
+    "id": "b1-g10",
+    "level": "b1",
+    "category": "Discourse Connectors",
+    "title": "Conectores para narrar y argumentar",
+    "rule": "Key connectors for B1: primero, luego, después, finalmente (sequence); sin embargo, aunque, pero (contrast); además, también, incluso (addition); porque, ya que, dado que (cause); para que, a fin de que (purpose).",
+    "examples": [
+      {
+        "es": "Primero estudié, luego comí y finalmente salí.",
+        "en": "First I studied, then I ate, and finally I went out."
+      },
+      {
+        "es": "Es tarde; sin embargo, hay mucho trabajo pendiente.",
+        "en": "It's late; however, there is a lot of work pending."
+      },
+      {
+        "es": "No fui a la fiesta porque estaba enfermo.",
+        "en": "I didn't go to the party because I was sick."
+      }
+    ]
+  },
+  {
+    "id": "b1-g11",
+    "level": "b1",
+    "category": "Irregular Verbs",
+    "title": "Pretérito — irregulares de cambio vocálico (-IR)",
+    "rule": "-IR stem-changing verbs also change in the preterite for third person (él/ella and ellos): e→i and o→u. Examples: pedir (pidió/pidieron), dormir (durmió/durmieron), morir (murió/murieron), servir (sirvió).",
+    "examples": [
+      {
+        "es": "El bebé durmió bien anoche.",
+        "en": "The baby slept well last night."
+      },
+      {
+        "es": "¿Qué pidieron de comer? — Pidieron pollo.",
+        "en": "What did they order? — They ordered chicken."
+      },
+      {
+        "es": "El gerente eligió a tres candidatos.",
+        "en": "The manager chose three candidates."
+      }
+    ]
+  },
+  {
+    "id": "b1-g12",
+    "level": "b1",
+    "category": "Subjunctive",
+    "title": "Presente de subjuntivo — formación",
+    "rule": "Start from the yo form of the present indicative, drop -o, then add 'opposite' vowel endings. -AR → -e, -es, -e, -emos, -en. -ER/-IR → -a, -as, -a, -amos, -an. Irregulars in yo present carry into all subjunctive forms.",
+    "examples": [
+      {
+        "es": "hablar → habl- → hable, hables, hable, hablemos, hablen",
+        "en": "to speak → speak (subj.): hable, hables..."
+      },
+      {
+        "es": "tener → tengo → teng- → tenga, tengas...",
+        "en": "to have → have (subj.): tenga..."
+      },
+      {
+        "es": "Es importante que él hable despacio.",
+        "en": "It's important that he speak slowly."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "conjugate",
+        "prompt": "Form the subjuntivo of \"hablar\" for \"tú\": Espero que tú ___ más.",
+        "answer": "hables"
+      },
+      {
+        "type": "fill",
+        "prompt": "Quiero que ella ___ (venir) a la fiesta. (subjuntivo)",
+        "answer": "venga"
+      },
+      {
+        "type": "choose",
+        "prompt": "Ojalá ___ (llover) mañana. (subjuntivo of llover, 3rd sg)",
+        "choices": [
+          "llueva",
+          "llueve",
+          "llovía",
+          "llovió"
+        ],
+        "answer": "llueva"
+      }
+    ]
+  },
+  {
+    "id": "b1-g13",
+    "level": "b1",
+    "category": "Subjunctive",
+    "title": "Subjuntivo con deseo y emoción",
+    "rule": "Use the subjunctive in a 'que' clause when the main clause expresses: desire (querer, desear, esperar), emotion (alegrarse, sentir, temer), recommendation (recomendar, sugerir, pedir), impersonal expressions (es importante, es necesario, es bueno que).",
+    "examples": [
+      {
+        "es": "Quiero que vengas a la fiesta.",
+        "en": "I want you to come to the party."
+      },
+      {
+        "es": "Me alegra que estés aquí.",
+        "en": "I'm glad you're here."
+      },
+      {
+        "es": "Es necesario que practiques todos los días.",
+        "en": "It's necessary that you practice every day."
+      }
+    ]
+  },
+  {
+    "id": "b1-g14",
+    "level": "b1",
+    "category": "Verbal Periphrases",
+    "title": "Perífrasis verbales esenciales",
+    "rule": "Verbal periphrases = auxiliary verb + infinitive or gerund. Key ones at B1: llevar + gerund (duration of action), acabar de + inf. (to have just done), dejar de + inf. (to stop doing), seguir/continuar + gerund (to keep doing), ponerse a + inf. (to start suddenly).",
+    "examples": [
+      {
+        "es": "Llevo dos horas esperando.",
+        "en": "I've been waiting for two hours."
+      },
+      {
+        "es": "Acabo de comer. No tengo hambre.",
+        "en": "I've just eaten. I'm not hungry."
+      },
+      {
+        "es": "Dejé de fumar hace un año.",
+        "en": "I stopped smoking a year ago."
+      }
+    ]
+  }
+]

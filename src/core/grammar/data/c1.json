@@ -1,0 +1,122 @@
+[
+  {
+    "id": "c1-g1", "level": "c1", "category": "Subjunctive",
+    "title": "Subjuntivo imperfecto — formación",
+    "rule": "Form: take the 3rd person plural preterite (ellos form), drop -ron, add -ra/-se endings. Both -ra and -se forms are equally correct. -ra: -ra, -ras, -ra, -ramos, -ran. Irregular preterite stems carry through: tuvieran, hicieran, fueran, pudieran.",
+    "examples": [
+      { "es": "hablar → hablaron → hablara / hablase", "en": "to speak → spoke → spoke (imperf. subj.)" },
+      { "es": "tener → tuvieron → tuviera / tuviese", "en": "to have → had (they) → had (imperf. subj.)" },
+      { "es": "ser/ir → fueron → fuera / fuese", "en": "to be/go → were/went → were (imperf. subj.)" }
+    ]
+  },
+  {
+    "id": "c1-g2", "level": "c1", "category": "Subjunctive",
+    "title": "Subjuntivo imperfecto — usos",
+    "rule": "Used: (1) in hypothetical 'si' clauses (si tuviera…), (2) after past trigger verbs (me pidió que…), (3) after 'ojalá' for unlikely wishes, (4) in formal/literary registers, (5) after 'como si' (as if).",
+    "examples": [
+      { "es": "Si tuviera más tiempo, aprendería chino.", "en": "If I had more time, I would learn Chinese." },
+      { "es": "Me pidió que llegara antes de las nueve.", "en": "She asked me to arrive before nine." },
+      { "es": "Habla como si supiera todo.", "en": "He talks as if he knew everything." }
+    ]
+  },
+  {
+    "id": "c1-g3", "level": "c1", "category": "Subjunctive",
+    "title": "Subjuntivo en cláusulas relativas",
+    "rule": "Use subjunctive in relative clauses when the antecedent is unknown, non-existent, or hypothetical (searching, negation, generalizing). Use indicative when the referent is known and specific.",
+    "examples": [
+      { "es": "Busco un trabajo que pague bien. (unknown — subj.)", "en": "I'm looking for a job that pays well. (not found yet)" },
+      { "es": "Tengo un trabajo que paga bien. (specific — indic.)", "en": "I have a job that pays well. (exists, known)" },
+      { "es": "No hay nadie que sepa la respuesta.", "en": "There's no one who knows the answer." }
+    ]
+  },
+  {
+    "id": "c1-g4", "level": "c1", "category": "Verbal Periphrases",
+    "title": "Perífrasis verbales avanzadas",
+    "rule": "Key C1 periphrases: llevar + gerund (duration up to now), venir + gerund (ongoing trend), andar + gerund (colloquial: going around doing), ir + gerund (gradual process), tener + participle (result state, emphasis on achievement).",
+    "examples": [
+      { "es": "Llevo tres años viviendo en Bogotá.", "en": "I've been living in Bogotá for three years." },
+      { "es": "Anda diciendo que va a renunciar.", "en": "He keeps going around saying he's going to resign. (colloquial)" },
+      { "es": "Tengo escritas veinte páginas.", "en": "I have twenty pages written (accomplished)." }
+    ]
+  },
+  {
+    "id": "c1-g5", "level": "c1", "category": "Past Tenses",
+    "title": "Pluscuamperfecto (Past Perfect)",
+    "rule": "Past Perfect = haber (imperfect: había, habías, había, habíamos, habían) + past participle. Describes an action completed BEFORE another past action. Often used with 'ya', 'todavía no', 'cuando', 'antes de que'.",
+    "examples": [
+      { "es": "Cuando llegué, ya habían comido.", "en": "When I arrived, they had already eaten." },
+      { "es": "No había dormido bien en semanas.", "en": "I hadn't slept well in weeks." },
+      { "es": "Antes de que llegaras, habíamos hablado con él.", "en": "Before you arrived, we had spoken with him." }
+    ]
+  },
+  {
+    "id": "c1-g6", "level": "c1", "category": "Past Tenses",
+    "title": "Contraste: perfecto compuesto vs indefinido (usos regionales)",
+    "rule": "In Spain: perfecto compuesto (he comido) for recent past connected to present; indefinido (comí) for completed past with specific time. In Latin America: indefinido dominates in both contexts. Understanding this variation prevents misinterpretation of native speakers.",
+    "examples": [
+      { "es": "Hoy he tenido una reunión. (Spain) / Hoy tuve una reunión. (LATAM)", "en": "I had a meeting today. (both grammatically valid, regional preference)" },
+      { "es": "¿Has visto esa peli? (Spain) / ¿Viste esa peli? (LATAM common)", "en": "Have you seen that movie? (same meaning, different register)" },
+      { "es": "Este año he viajado mucho. — universal context linked to present", "en": "This year I've travelled a lot. — connection to current year makes perf. compuesto natural" }
+    ]
+  },
+  {
+    "id": "c1-g7", "level": "c1", "category": "Discourse Connectors",
+    "title": "Organizadores del discurso",
+    "rule": "Advanced discourse markers: en cuanto a / respecto a (as for), en lo que se refiere a (with regard to), por otro lado (on the other hand), ahora bien (however, now), dicho esto (having said that), es más (moreover/in fact), a saber (namely).",
+    "examples": [
+      { "es": "En cuanto a los costos, habría que reconsiderar el presupuesto.", "en": "As for costs, we would need to reconsider the budget." },
+      { "es": "Ahora bien, eso no significa que debamos renunciar.", "en": "However, that doesn't mean we should give up." },
+      { "es": "Es más, los datos confirman lo contrario.", "en": "Moreover, the data confirm the opposite." }
+    ]
+  },
+  {
+    "id": "c1-g8", "level": "c1", "category": "Discourse Connectors",
+    "title": "Reformulación y aclaración",
+    "rule": "To reformulate or clarify: es decir (that is to say), o sea (I mean / that is — colloquial), esto es (this is, formal), a saber (namely), en otras palabras (in other words), me refiero a (I mean/refer to), dicho de otro modo (put another way).",
+    "examples": [
+      { "es": "El plan fracasó; es decir, perdimos la inversión.", "en": "The plan failed; that is to say, we lost the investment." },
+      { "es": "O sea, no vas a venir, ¿verdad?", "en": "So, you're not coming, right? (colloquial clarification)" },
+      { "es": "Necesitamos más recursos, dicho de otro modo, más financiación.", "en": "We need more resources — put another way, more funding." }
+    ]
+  },
+  {
+    "id": "c1-g9", "level": "c1", "category": "Style & Register",
+    "title": "Registro formal vs coloquial",
+    "rule": "Formal Spanish: longer sentences, subjunctive, passive, impersonal se, no contractions, complex connectors. Colloquial: short sentences, indicative preferred, ellipsis, fillers (pues, o sea, igual, de hecho), informal vocab (tío, genial, un montón).",
+    "examples": [
+      { "es": "Formal: Se solicita que todos los participantes presenten documentación. / Coloquial: Traigan sus papeles.", "en": "Formal: All participants are requested to present documentation. / Informal: Bring your papers." },
+      { "es": "Coloquial: O sea, llegué tardísimo y no me dejaron entrar.", "en": "Like, I arrived super late and they didn't let me in." },
+      { "es": "Formal: Con respecto a su solicitud… / Coloquial: Mira, sobre lo que me pediste…", "en": "Formal: With regard to your request… / Informal: Look, about what you asked me…" }
+    ]
+  },
+  {
+    "id": "c1-g10", "level": "c1", "category": "Pronouns",
+    "title": "Pronombres indefinidos",
+    "rule": "Indefinite pronouns: alguien/nadie (someone/no one), algo/nada (something/nothing), alguno/ninguno (some/none — agree in gender/number), todo/todos (everything/everyone), cualquiera (any/anyone), cada uno (each one). Negative ones don't require 'no' if placed before verb.",
+    "examples": [
+      { "es": "¿Hay alguien en casa? — No, no hay nadie.", "en": "Is there anyone at home? — No, there's no one." },
+      { "es": "Ninguna de las opciones me convence.", "en": "None of the options convinces me." },
+      { "es": "Cualquiera puede aprender español con práctica.", "en": "Anyone can learn Spanish with practice." }
+    ]
+  },
+  {
+    "id": "c1-g11", "level": "c1", "category": "Nouns & Articles",
+    "title": "El artículo neutro 'lo'",
+    "rule": "'Lo' + adjective/adverb/past participle creates noun phrases expressing abstract or general ideas. Lo + que = 'what / that which' (relative). Lo + adjective + que = how (exclamatory/relative).",
+    "examples": [
+      { "es": "Lo difícil es mantener la motivación.", "en": "The difficult thing (= what's difficult) is keeping motivation." },
+      { "es": "Lo que más me gusta es viajar.", "en": "What I like most is travelling." },
+      { "es": "No sabes lo cansado que estoy.", "en": "You don't know how tired I am." }
+    ]
+  },
+  {
+    "id": "c1-g12", "level": "c1", "category": "Verbal Periphrases",
+    "title": "El gerundio — usos y restricciones",
+    "rule": "Use gerund for: ongoing action (estar + gerund), simultaneous action, manner. Do NOT use gerund to express result, relative clause, or to introduce a consequence — this is the 'gerundio del boletín' error (common in journalism/bureaucratic language).",
+    "examples": [
+      { "es": "Correcto: Salió sonriendo. (simultaneous)", "en": "Correct: He left smiling." },
+      { "es": "Incorrecto: *Una ley modificando el sistema → que modifica el sistema", "en": "Wrong: *A law modifying the system → that modifies the system" },
+      { "es": "Correcto: Habiendo terminado, envió el informe.", "en": "Correct: Having finished, he sent the report. (prior action)" }
+    ]
+  }
+]

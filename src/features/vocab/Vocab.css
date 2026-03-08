@@ -1,0 +1,143 @@
+.vocab-screen {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 2.5rem var(--content-pad) 3.5rem;
+  min-height: 100dvh;
+}
+
+.vocab-intro {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.vocab-options { display: flex; flex-direction: column; gap: 0.6rem; }
+
+/* ── Info tooltip wrapper ── */
+.vocab-option-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.voc-info-btn {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-faint);
+  padding: 0.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.15s;
+  z-index: 2;
+}
+.voc-info-btn:hover { color: var(--text-muted); }
+
+.voc-tooltip {
+  position: relative;
+  margin-top: 0.3rem;
+  padding: 0.85rem 1rem;
+  background: var(--surface-2, #f7f7f9);
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  font-size: 0.8rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  animation: fadeUp 0.18s ease;
+}
+
+.voc-tooltip-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.6rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-faint);
+  padding: 0;
+  display: flex;
+}
+
+.voc-tooltip-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.4rem;
+  font-family: var(--font-display);
+}
+
+.voc-tooltip-example {
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+.voc-tooltip code {
+  display: inline-block;
+  margin-top: 0.25rem;
+  font-family: monospace;
+  font-size: 0.75rem;
+  background: var(--surface);
+  padding: 0.35rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  white-space: pre-line;
+  not-italic: true;
+  font-style: normal;
+}
+
+.vocab-option-card {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  width: 100%;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  background: var(--card-bg);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.12s;
+  font-family: inherit;
+  box-shadow: var(--shadow-sm);
+}
+
+.vocab-option-card:hover {
+  border-color: var(--red);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.voc-icon { font-size: 1.6rem; flex-shrink: 0; }
+
+.voc-body { flex: 1; display: flex; flex-direction: column; gap: 0.15rem; }
+.voc-label { font-size: 0.97rem; font-weight: 700; color: var(--text); }
+.voc-desc  { font-size: 0.78rem; color: var(--text-muted); }
+.voc-arrow { font-size: 1.3rem; color: var(--border); flex-shrink: 0; }
+
+.vocab-current {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1rem;
+  background: var(--card-bg);
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.vocab-current-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.vocab-current .btn { width: 100%; }

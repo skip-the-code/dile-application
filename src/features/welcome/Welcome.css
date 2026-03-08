@@ -1,0 +1,298 @@
+/* ── Welcome / Splash screen ── */
+.welcome-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  background: linear-gradient(150deg, #7B1010 0%, #3D0505 55%, #1A0202 100%);
+  overflow: hidden;
+  transition: opacity 0.22s ease;
+}
+
+.welcome-screen.welcome-leaving {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ── Decorative layer ── */
+.welcome-decor-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.decor {
+  position: absolute;
+  color: white;
+  opacity: 0;
+  animation: decorFade 0.8s ease forwards;
+}
+
+/* Positions & opacities */
+.decor-guitar {
+  right: -40px; top: 44%;
+  transform: translateY(-50%) rotate(15deg);
+  animation-delay: 0.15s; animation-duration: 1s;
+  color: rgba(255,255,255,0.07);
+}
+.decor-sun {
+  width: 190px; height: 190px;
+  top: -50px; right: 40px;
+  animation-delay: 0.05s; animation-duration: 1.1s;
+}
+.decor-sun circle, .decor-sun line { fill: rgba(255,255,255,0.06); stroke: rgba(255,255,255,0.06); }
+
+.decor-chili {
+  width: 55px; height: 110px;
+  left: 18px; bottom: 18%;
+  transform: rotate(-18deg);
+  animation-delay: 0.25s;
+  color: rgba(255,255,255,0.06);
+}
+.decor-chili path { fill: rgba(255,255,255,0.06); stroke: rgba(255,255,255,0.06); }
+
+.decor-sombrero {
+  width: 160px; height: 88px;
+  left: -30px; top: 12%;
+  transform: rotate(8deg);
+  animation-delay: 0.2s;
+  color: rgba(255,255,255,0.05);
+}
+.decor-sombrero ellipse, .decor-sombrero path { fill: rgba(255,255,255,0.05); stroke: rgba(255,255,255,0.05); }
+
+.decor-maraca {
+  width: 40px; height: 90px;
+  right: 22%; bottom: 20%;
+  transform: rotate(10deg);
+  animation-delay: 0.3s;
+  color: rgba(255,255,255,0.055);
+}
+.decor-maraca ellipse, .decor-maraca rect { fill: rgba(255,255,255,0.055); }
+
+.decor-book  { right: 28%; top: 8%;  transform: rotate(-8deg);  color: rgba(255,255,255,0.06); animation-delay: 0.4s; }
+.decor-mic   { left: 12%;  top: 28%; transform: rotate(12deg);  color: rgba(255,255,255,0.05); animation-delay: 0.45s; }
+.decor-msg   { left: 30%;  bottom: 22%; transform: rotate(-6deg); color: rgba(255,255,255,0.05); animation-delay: 0.5s; }
+.decor-grad  { right: 8%;  bottom: 14%; transform: rotate(5deg);  color: rgba(255,255,255,0.05); animation-delay: 0.35s; }
+
+.decor-star1 { top: 18%;  left: 58%;  animation-delay: 0.6s;  color: rgba(255,255,255,0.15); }
+.decor-star2 { top: 60%;  left: 8%;   animation-delay: 0.7s;  color: rgba(255,255,255,0.12); }
+.decor-star3 { top: 8%;   left: 32%;  animation-delay: 0.65s; color: rgba(255,255,255,0.10); }
+.decor-star4 { top: 72%;  right: 18%; animation-delay: 0.75s; color: rgba(255,255,255,0.10); }
+
+.decor-circle {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.05);
+  animation: decorFade 1.2s ease forwards;
+  opacity: 0;
+}
+.decor-circle-1 { width: 380px; height: 380px; top: -130px; right: -100px; animation-delay: 0s; }
+.decor-circle-2 { width: 260px; height: 260px; bottom: -80px; left: -80px; animation-delay: 0.1s; }
+.decor-circle-3 { width: 160px; height: 160px; bottom: 60px; right: 60px; border-color: rgba(255,255,255,0.03); animation-delay: 0.2s; }
+
+@keyframes decorFade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ── Main content: vertically centred with controlled gap ── */
+.welcome-content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 380px;
+  padding: 0 1.75rem;
+  min-height: 100dvh;
+  gap: clamp(2.2rem, 7vh, 3.5rem);
+  /* slight upward shift so content sits at ≈ 45% not dead-centre */
+  padding-top: clamp(1.5rem, 5vh, 3rem);
+  padding-bottom: clamp(3rem, 8vh, 5rem);
+}
+
+/* ── Top section: brand ── */
+.welcome-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+  text-align: center;
+}
+
+/* Staggered entrance */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-up-1 { opacity: 0; animation: fadeUp 0.5s ease 0.2s forwards; }
+.fade-up-2 { opacity: 0; animation: fadeUp 0.5s ease 0.35s forwards; }
+.fade-up-3 { opacity: 0; animation: fadeUp 0.5s ease 0.55s forwards; }
+.fade-up-4 { opacity: 0; animation: fadeUp 0.5s ease 0.7s forwards; }
+
+.welcome-flags {
+  font-size: 1.4rem;
+  letter-spacing: 0.3em;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));
+}
+
+.welcome-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.welcome-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(4rem, 18vw, 6rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+  line-height: 1;
+  text-shadow: 0 2px 24px rgba(0,0,0,0.3);
+}
+
+.welcome-title-dot {
+  color: rgba(255, 170, 130, 0.95);
+  letter-spacing: 0;
+}
+
+.welcome-tagline {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.42);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* ── Bottom section: login ── */
+.welcome-bottom {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.welcome-login-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.88);
+  letter-spacing: -0.01em;
+}
+
+/* ── Login card ── */
+.welcome-login-card {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+  padding: 1.25rem 1.1rem 1.1rem;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* ── Login form ── */
+.welcome-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  width: 100%;
+}
+
+.wl-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.24rem;
+}
+
+.wl-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.wl-input-wrap { position: relative; }
+
+.wl-input {
+  width: 100%;
+  padding: 0.65rem 0.9rem;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 9px;
+  color: #fff;
+  font-size: 0.9rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.15s, background 0.15s;
+  box-sizing: border-box;
+}
+
+.wl-input::placeholder { color: rgba(255,255,255,0.22); }
+.wl-input:focus { border-color: rgba(255,255,255,0.38); background: rgba(255,255,255,0.1); }
+.wl-input.wl-input-error { border-color: rgba(255,100,100,0.5); }
+.wl-input-wrap .wl-input { padding-right: 2.4rem; }
+
+.wl-eye {
+  position: absolute;
+  right: 0.7rem; top: 50%;
+  transform: translateY(-50%);
+  background: none; border: none;
+  color: rgba(255,255,255,0.3);
+  cursor: pointer; padding: 0.2rem;
+  display: flex; align-items: center;
+  transition: color 0.12s;
+}
+.wl-eye:hover { color: rgba(255,255,255,0.6); }
+
+.wl-error {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.76rem;
+  color: rgba(255,150,150,0.95);
+  background: rgba(180,30,30,0.25);
+  border: 1px solid rgba(255,100,100,0.18);
+  border-radius: 8px;
+  padding: 0.4rem 0.6rem;
+}
+
+.welcome-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.78rem 1.5rem;
+  margin-top: 0.35rem;
+  background: #ffffff;
+  color: #5C0D0D;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.12s;
+}
+.welcome-cta:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,0.38); }
+.welcome-cta:active:not(:disabled) { transform: translateY(0); }
+.welcome-cta:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.welcome-caption {
+  font-size: 0.68rem;
+  color: rgba(255,255,255,0.25);
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+.welcome-caption strong {
+  color: rgba(255,255,255,0.42);
+  font-weight: 600;
+}

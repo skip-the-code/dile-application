@@ -1,0 +1,52 @@
+[
+  {
+    "id": "a1-1", "level": "a1", "topic": "food",
+    "title": "En el café",
+    "text": "María va al café. Ella pide un café y un sandwich. El mesero es amable. El café cuesta tres dólares. María paga y dice gracias.",
+    "questions": [
+      { "q": "¿Qué pide María?", "options": ["Un café y un sandwich", "Solo un café", "Un jugo y una torta", "Nada"], "correct": 0 },
+      { "q": "¿Cómo es el mesero?", "options": ["Enojado", "Amable", "Cansado", "Ocupado"], "correct": 1 },
+      { "q": "¿Cuánto cuesta el café?", "options": ["Dos dólares", "Cinco dólares", "Tres dólares", "Un dólar"], "correct": 2 }
+    ]
+  },
+  {
+    "id": "a1-2", "level": "a1", "topic": "daily-life",
+    "title": "Mi familia",
+    "text": "Yo tengo una familia pequeña. Mi mamá se llama Rosa y mi papá se llama Luis. Tengo un hermano. Él se llama Carlos. Vivimos en un apartamento en la ciudad.",
+    "questions": [
+      { "q": "¿Cómo se llama el papá?", "options": ["Carlos", "Rosa", "Luis", "Pedro"], "correct": 2 },
+      { "q": "¿Dónde viven?", "options": ["En una casa en el campo", "En un apartamento en la ciudad", "En un hotel", "En una playa"], "correct": 1 },
+      { "q": "¿Cuántos hermanos tiene el narrador?", "options": ["Ninguno", "Dos", "Tres", "Uno"], "correct": 3 }
+    ]
+  },
+  {
+    "id": "a1-3", "level": "a1", "topic": "daily-life",
+    "title": "El clima hoy",
+    "text": "Hoy hace mucho calor. La temperatura es de treinta grados. No hay nubes en el cielo. Quiero tomar agua fría. Voy a la tienda a comprar una botella de agua.",
+    "questions": [
+      { "q": "¿Cómo está el tiempo hoy?", "options": ["Frío", "Lluvioso", "Caluroso", "Nublado"], "correct": 2 },
+      { "q": "¿Qué quiere tomar el narrador?", "options": ["Café", "Jugo", "Agua fría", "Leche"], "correct": 2 },
+      { "q": "¿Cuántos grados hace?", "options": ["Veinte", "Veinticinco", "Treinta", "Cuarenta"], "correct": 2 }
+    ]
+  },
+  {
+    "id": "a1-4", "level": "a1", "topic": "travel",
+    "title": "En el aeropuerto",
+    "text": "Pedro está en el aeropuerto. Tiene su maleta y su pasaporte. El avión sale a las diez de la mañana. Él va a México. El vuelo dura tres horas.",
+    "questions": [
+      { "q": "¿Adónde va Pedro?", "options": ["A Colombia", "A México", "A Argentina", "A España"], "correct": 1 },
+      { "q": "¿A qué hora sale el avión?", "options": ["A las ocho", "A las nueve", "A las diez", "A las once"], "correct": 2 },
+      { "q": "¿Cuánto dura el vuelo?", "options": ["Una hora", "Dos horas", "Tres horas", "Cuatro horas"], "correct": 2 }
+    ]
+  },
+  {
+    "id": "a1-5", "level": "a1", "topic": "food",
+    "title": "El mercado",
+    "text": "Hoy voy al mercado con mi mamá. Compramos tomates, plátanos y pollo. Los tomates cuestan dos pesos. Los plátanos son amarillos y dulces. El mercado está cerca de la casa.",
+    "questions": [
+      { "q": "¿Qué compran en el mercado?", "options": ["Pan y leche", "Tomates, plátanos y pollo", "Arroz y frijoles", "Café y azúcar"], "correct": 1 },
+      { "q": "¿Cómo son los plátanos?", "options": ["Verdes y amargos", "Rojos y dulces", "Amarillos y dulces", "Negros y grandes"], "correct": 2 },
+      { "q": "¿Dónde está el mercado?", "options": ["Lejos de la casa", "En otra ciudad", "Cerca de la casa", "En el centro comercial"], "correct": 2 }
+    ]
+  }
+]

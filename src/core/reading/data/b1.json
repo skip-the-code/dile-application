@@ -1,0 +1,52 @@
+[
+  {
+    "id": "b1-1", "level": "b1", "topic": "work",
+    "title": "Un cambio de trabajo",
+    "text": "Después de cinco años en la misma empresa, Valentina decidió buscar nuevas oportunidades. Sentía que había aprendido todo lo que podía en su puesto actual y quería un reto mayor. Envió su currículum a varias compañías y, después de tres entrevistas, recibió una oferta muy buena. El nuevo trabajo implica más responsabilidades, pero también ofrece un mejor sueldo y más posibilidades de crecimiento.",
+    "questions": [
+      { "q": "¿Por qué decidió Valentina cambiar de trabajo?", "options": ["Porque la despidieron", "Porque ya no aprendía nada nuevo y quería más retos", "Porque el sueldo era muy bajo", "Porque se mudó de ciudad"], "correct": 1 },
+      { "q": "¿Cuántas entrevistas tuvo antes de recibir la oferta?", "options": ["Una", "Dos", "Tres", "Cuatro"], "correct": 2 },
+      { "q": "¿Qué ofrece el nuevo trabajo además de más responsabilidades?", "options": ["Menos horas y más vacaciones", "Un mejor sueldo y más crecimiento", "Un equipo más pequeño", "Trabajo desde casa"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "b1-2", "level": "b1", "topic": "food",
+    "title": "La comida callejera en México",
+    "text": "La comida callejera es parte fundamental de la cultura mexicana. Los tacos, las quesadillas, los elotes y los esquites se venden en puestos por toda la ciudad. Comer en la calle no solo es económico, sino también una experiencia social: la gente se junta alrededor de los puestos, conversa y comparte. Muchos chefs de restaurantes famosos admiten que aprendieron a cocinar observando a las señoras de los puestos callejeros.",
+    "questions": [
+      { "q": "¿Qué es lo que hace especial a la comida callejera, además del precio?", "options": ["La higiene garantizada", "La experiencia social que genera", "Los ingredientes importados", "La rapidez del servicio"], "correct": 1 },
+      { "q": "¿Qué admiten algunos chefs famosos?", "options": ["Que la comida callejera es inferior", "Que aprendieron observando a vendedores callejeros", "Que nunca comen en la calle", "Que prefieren cocinar en restaurantes"], "correct": 1 },
+      { "q": "¿Cuál de los siguientes NO se menciona como comida callejera típica?", "options": ["Tacos", "Esquites", "Tamales", "Elotes"], "correct": 2 }
+    ]
+  },
+  {
+    "id": "b1-3", "level": "b1", "topic": "daily-life",
+    "title": "Vivir lejos de casa",
+    "text": "Cuando Daniel se mudó a otra ciudad por trabajo, lo primero que extrañó fue la comida de su mamá. Con el tiempo, también echó de menos los domingos en familia, los ruidos de su barrio y hasta el olor de la panadería de la esquina. Aprendió que echar de menos algo no significa que tomaste una mala decisión; significa que lo que dejaste atrás era valioso. Poco a poco, empezó a construir nuevas rutinas y nuevas amistades.",
+    "questions": [
+      { "q": "¿Qué fue lo primero que extrañó Daniel?", "options": ["Sus amigos", "La comida de su mamá", "Su trabajo anterior", "El clima de su ciudad"], "correct": 1 },
+      { "q": "¿Qué conclusión saca Daniel sobre extrañar algo?", "options": ["Que tomó una mala decisión al mudarse", "Que lo que dejó atrás era valioso", "Que debería volver a casa pronto", "Que la nueva ciudad no le gusta"], "correct": 1 },
+      { "q": "¿Qué extraña Daniel además de la comida de su mamá?", "options": ["Su coche y su ropa", "Los domingos en familia y los ruidos del barrio", "Sus libros y sus mascotas", "Su habitación y sus vecinos"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "b1-4", "level": "b1", "topic": "society",
+    "title": "El voluntariado en Latinoamérica",
+    "text": "Cada vez más jóvenes en Latinoamérica dedican parte de su tiempo al voluntariado. Algunos trabajan con comunidades indígenas, otros apoyan bancos de alimentos o ayudan en campañas de salud. Las organizaciones señalan que el voluntariado no solo beneficia a las comunidades, sino también al propio voluntario: desarrolla habilidades, amplía la red de contactos y mejora la salud mental. Sin embargo, expertos advierten que el voluntariado mal organizado puede hacer más daño que bien.",
+    "questions": [
+      { "q": "¿Quiénes son los protagonistas del voluntariado según el texto?", "options": ["Los adultos mayores", "Los jóvenes", "Las empresas privadas", "Los políticos"], "correct": 1 },
+      { "q": "¿Qué beneficios menciona el texto para el voluntario?", "options": ["Mayor salario y prestigio", "Habilidades, contactos y salud mental mejorada", "Experiencia laboral formal", "Acceso a becas de estudio"], "correct": 1 },
+      { "q": "¿Qué advierten los expertos?", "options": ["Que el voluntariado no funciona", "Que el voluntariado mal organizado puede hacer daño", "Que las ONG son poco confiables", "Que el voluntariado solo beneficia a las empresas"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "b1-5", "level": "b1", "topic": "travel",
+    "title": "Cartagena de Indias",
+    "text": "Cartagena de Indias, en la costa norte de Colombia, es una de las ciudades más visitadas de América Latina. Su centro histórico, rodeado por murallas coloniales, fue declarado Patrimonio de la Humanidad por la UNESCO. Los turistas pasean por sus calles coloridas, prueban la gastronomía del Caribe y disfrutan del clima cálido. Además del turismo cultural, la ciudad ofrece playas hermosas en islas cercanas como Barú y el Rosario.",
+    "questions": [
+      { "q": "¿Dónde está Cartagena de Indias?", "options": ["En el sur de Colombia", "En la costa norte de Colombia", "En Venezuela", "En la costa del Pacífico"], "correct": 1 },
+      { "q": "¿Qué distinción tiene el centro histórico de Cartagena?", "options": ["Es la ciudad más grande de Colombia", "Es Patrimonio de la Humanidad por la UNESCO", "Tiene el puerto más activo de Latinoamérica", "Es la capital de Colombia"], "correct": 1 },
+      { "q": "¿Qué islas cercanas menciona el texto?", "options": ["Providencia y San Andrés", "Barú y el Rosario", "Gorgona y Malpelo", "Urabá y Capurganá"], "correct": 1 }
+    ]
+  }
+]

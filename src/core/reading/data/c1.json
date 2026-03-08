@@ -1,0 +1,52 @@
+[
+  {
+    "id": "c1-1", "level": "c1", "topic": "tech",
+    "title": "La paradoja del progreso",
+    "text": "El progreso tecnológico ha traído consigo una paradoja que los sociólogos contemporáneos denominan la 'trampa de la eficiencia': a medida que las herramientas digitales reducen el tiempo necesario para completar tareas, las expectativas sobre la productividad individual se elevan proporcionalmente, anulando así los beneficios del tiempo liberado. Esta dinámica se ha intensificado con la normalización del trabajo remoto, que ha desdibujado los límites entre la vida laboral y la personal. El resultado es una clase trabajadora hiperconectada que, paradójicamente, experimenta mayores niveles de agotamiento que sus predecesores en contextos de trabajo presencial.",
+    "questions": [
+      { "q": "¿Qué entienden los sociólogos por 'trampa de la eficiencia'?", "options": ["Que la tecnología causa desempleo masivo", "Que las expectativas de productividad suben al ritmo de la tecnología, anulando el tiempo ganado", "Que el trabajo remoto es inevitablemente menos productivo", "Que las herramientas digitales crean dependencia"], "correct": 1 },
+      { "q": "¿Qué efecto ha tenido el trabajo remoto según el texto?", "options": ["Ha mejorado el equilibrio entre trabajo y vida personal", "Ha desdibujado los límites entre lo laboral y lo personal", "Ha reducido las horas de trabajo en todo el mundo", "Ha generado más empleo en sectores tradicionales"], "correct": 1 },
+      { "q": "¿Cuál es la paradoja central que describe el texto?", "options": ["Que la tecnología crea más trabajo del que elimina", "Que los trabajadores modernos están más agotados a pesar de tener más herramientas", "Que el trabajo presencial es más productivo que el remoto", "Que las ciudades crecen más rápido que la tecnología"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "c1-2", "level": "c1", "topic": "society",
+    "title": "La memoria colectiva y el espacio urbano",
+    "text": "Las ciudades no son simples agrupaciones de edificios e infraestructuras: son también repositorios de memoria colectiva. Los monumentos, los nombres de las calles y los espacios públicos actúan como anclajes que vinculan a una comunidad con su pasado. Sin embargo, estas marcas urbanas no son neutrales: reflejan las narrativas dominantes de cada época y, con frecuencia, invisibilizan a grupos históricamente marginados. En los últimos años, debates en torno a la resignificación de monumentos han puesto de manifiesto la tensión entre la preservación del patrimonio y la necesidad de construir una memoria más inclusiva y representativa.",
+    "questions": [
+      { "q": "Según el texto, ¿qué función cumplen los monumentos y nombres de calles?", "options": ["Atraer turismo a las ciudades", "Vincular a la comunidad con su pasado", "Guiar a los ciudadanos en el espacio urbano", "Generar identidad nacional uniforme"], "correct": 1 },
+      { "q": "¿Qué crítica hace el texto sobre las marcas urbanas existentes?", "options": ["Que son demasiado modernas", "Que reflejan narrativas dominantes e invisibilizan a grupos marginados", "Que generan conflictos entre países vecinos", "Que no representan adecuadamente a los líderes históricos"], "correct": 1 },
+      { "q": "¿Qué tensión identifican los debates sobre resignificación de monumentos?", "options": ["Entre arquitectura antigua y moderna", "Entre preservar el patrimonio y construir una memoria más inclusiva", "Entre distintos grupos políticos en el poder", "Entre el turismo y el uso cotidiano del espacio público"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "c1-3", "level": "c1", "topic": "work",
+    "title": "La automatización y el futuro del empleo",
+    "text": "La automatización plantea uno de los debates más urgentes sobre el futuro del mercado laboral. Mientras algunos economistas advierten sobre la destrucción masiva de empleos de baja cualificación, otros argumentan que, históricamente, cada ola tecnológica ha creado más puestos de trabajo de los que ha eliminado. Lo que sí parece claro es que los empleos más vulnerables son aquellos basados en tareas repetitivas y predecibles, mientras que las profesiones que requieren creatividad, empatía e interpretación contextual son más difíciles de automatizar. La pregunta no es si la automatización llegará, sino si los sistemas educativos y las políticas de reconversión profesional estarán listos para responder.",
+    "questions": [
+      { "q": "¿Qué empleos son más vulnerables a la automatización según el texto?", "options": ["Los que requieren creatividad e interpretación", "Los basados en tareas repetitivas y predecibles", "Los relacionados con la educación y la salud", "Los trabajos en el sector tecnológico"], "correct": 1 },
+      { "q": "¿Qué argumentan los economistas optimistas?", "options": ["Que la automatización no afectará al empleo", "Que cada ola tecnológica ha creado más empleos de los que ha eliminado", "Que los empleos manuales siempre serán necesarios", "Que la tecnología solo beneficia a los países ricos"], "correct": 1 },
+      { "q": "¿Cuál es la pregunta clave que plantea el texto?", "options": ["Si debemos frenar la automatización", "Si los sistemas educativos y de reconversión estarán listos", "Si los robots pagarán impuestos", "Si la automatización aumentará la desigualdad"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "c1-4", "level": "c1", "topic": "language",
+    "title": "El español como lengua global",
+    "text": "Con más de 500 millones de hablantes nativos y una presencia creciente en medios digitales, el español es hoy la segunda lengua más hablada del mundo por número de nativos, y la cuarta más usada en internet. Sin embargo, su expansión no está exenta de tensiones: la influencia del inglés genera fenómenos como el 'spanglish' y la incorporación de anglicismos que algunos puristas lamentan. Lingüistas como Ángel López García argumentan que estas transformaciones son parte natural de la vitalidad de la lengua, y que pretender una pureza lingüística estática es contrario a la naturaleza misma del lenguaje humano.",
+    "questions": [
+      { "q": "¿Qué posición ocupa el español entre las lenguas más habladas por hablantes nativos?", "options": ["Primera", "Segunda", "Tercera", "Cuarta"], "correct": 1 },
+      { "q": "¿Qué fenómeno generan la influencia del inglés y el contacto de lenguas?", "options": ["El desuso del español en internet", "El spanglish y la incorporación de anglicismos", "La desaparición de dialectos regionales", "Una mayor uniformidad lingüística"], "correct": 1 },
+      { "q": "¿Cuál es la posición de lingüistas como López García?", "options": ["Que el español debe protegerse de influencias extranjeras", "Que los cambios son parte de la vitalidad natural de la lengua", "Que el spanglish es un idioma independiente", "Que la Academia debe prohibir los anglicismos"], "correct": 1 }
+    ]
+  },
+  {
+    "id": "c1-5", "level": "c1", "topic": "society",
+    "title": "El movimiento feminista en América Latina",
+    "text": "En los últimos años, América Latina ha sido escenario de movilizaciones feministas de gran envergadura. Las marchas del 8 de marzo, el colectivo Ni Una Más y el pañuelazo verde en torno al debate sobre el aborto han redefinido la agenda pública en países como Argentina, México y Colombia. Analistas señalan que la fuerza del movimiento radica en su capacidad de articular demandas muy diversas —violencia de género, brecha salarial, derechos reproductivos— bajo una identidad política común. El debate, sin embargo, no está cerrado: las resistencias culturales y religiosas mantienen vivas las tensiones.",
+    "questions": [
+      { "q": "¿Qué países menciona el texto en relación con las movilizaciones feministas?", "options": ["Venezuela, Bolivia y Paraguay", "Argentina, México y Colombia", "Chile, Perú y Ecuador", "Brasil, Uruguay y Costa Rica"], "correct": 1 },
+      { "q": "¿Cuál es la fortaleza del movimiento según los analistas?", "options": ["Su financiación internacional", "Su capacidad de articular demandas diversas bajo una identidad común", "Su vínculo con partidos políticos", "Su presencia exclusiva en redes sociales"], "correct": 1 },
+      { "q": "¿Por qué el debate no está cerrado según el texto?", "options": ["Porque el movimiento no tiene líderes reconocidos", "Porque las resistencias culturales y religiosas mantienen las tensiones", "Porque los gobiernos han ignorado completamente el movimiento", "Porque las demandas son demasiado radicales para la mayoría"], "correct": 1 }
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "b2-g1", "level": "b2", "category": "Subjunctive",
+    "title": "Subjuntivo — duda, negación y juicio",
+    "rule": "Use subjunctive after: expressions of doubt (dudar que, no creer que, no pensar que), denial (negar que), and impersonal judgement (es raro que, es posible que, es una pena que). Contrast: creo que + indicative (I think), no creo que + subjunctive (I don't think).",
+    "examples": [
+      { "es": "No creo que sea verdad.", "en": "I don't think it's true." },
+      { "es": "Dudo que lleguen a tiempo.", "en": "I doubt they'll arrive on time." },
+      { "es": "Es una pena que no puedas venir.", "en": "It's a shame you can't come." }
+    ]
+  },
+  {
+    "id": "b2-g2", "level": "b2", "category": "Subjunctive",
+    "title": "Subjuntivo en cláusulas temporales (futuro)",
+    "rule": "When a temporal clause refers to the future, use subjunctive (not future or present indicative) after: cuando, hasta que, en cuanto, tan pronto como, después de que, antes de que, mientras.",
+    "examples": [
+      { "es": "Cuando llegues, llámame. (not *Cuando llegarás)", "en": "When you arrive, call me." },
+      { "es": "Espera hasta que pare de llover.", "en": "Wait until it stops raining." },
+      { "es": "En cuanto tenga noticias, te aviso.", "en": "As soon as I have news, I'll let you know." }
+    ]
+  },
+  {
+    "id": "b2-g3", "level": "b2", "category": "Subjunctive",
+    "title": "Subjuntivo en cláusulas concesivas y condicionales",
+    "rule": "Use subjunctive after: aunque (even if/even though — when meaning 'even if'), a menos que (unless), con tal de que (provided that), siempre que (as long as), en caso de que (in case).",
+    "examples": [
+      { "es": "Aunque llueva, voy al partido. (even if it rains)", "en": "Even if it rains, I'm going to the game." },
+      { "es": "No iré a menos que me inviten.", "en": "I won't go unless they invite me." },
+      { "es": "Puedes salir siempre que termines la tarea.", "en": "You can go out as long as you finish your homework." }
+    ]
+  },
+  {
+    "id": "b2-g4", "level": "b2", "category": "Future & Conditional",
+    "title": "Condicional simple",
+    "rule": "The conditional expresses hypothetical or polite actions. Add to the infinitive: -ía, -ías, -ía, -íamos, -ían. Irregular stems mirror the future: tendr-, har-, dir-, podr-, vendr-, etc.",
+    "examples": [
+      { "es": "¿Podrías ayudarme? (polite request)", "en": "Could you help me?" },
+      { "es": "Si tuviera tiempo, viajaría por todo el continente.", "en": "If I had time, I would travel all over the continent." },
+      { "es": "Yo en tu lugar no lo haría.", "en": "In your place, I wouldn't do it." }
+    ]
+  },
+  {
+    "id": "b2-g5", "level": "b2", "category": "Future & Conditional",
+    "title": "Si + imperfecto subj. + condicional (2ª condicional)",
+    "rule": "Contrary-to-fact hypothetical about the present/future: Si + imperfect subjunctive, conditional. The imperfect subjunctive (see C1) uses -ra or -se forms. This structure is very common in natural speech.",
+    "examples": [
+      { "es": "Si tuviera más dinero, compraría una casa.", "en": "If I had more money (I don't), I would buy a house." },
+      { "es": "Si pudiera, viviría en Colombia.", "en": "If I could, I would live in Colombia." },
+      { "es": "¿Qué harías si ganaras la lotería?", "en": "What would you do if you won the lottery?" }
+    ]
+  },
+  {
+    "id": "b2-g6", "level": "b2", "category": "Past Tenses",
+    "title": "Pretérito perfecto compuesto",
+    "rule": "Present perfect = haber (present) + past participle. Used for past actions with a connection to the present, or within a time frame that includes now (hoy, esta semana, este año). In Latin America, the simple preterite (indefinido) is often preferred over the perfect in everyday speech.",
+    "examples": [
+      { "es": "He comido muy bien hoy. / Esta semana he trabajado mucho.", "en": "I've eaten very well today. / I've worked a lot this week." },
+      { "es": "¿Has visto esa película? — Sí, la vi la semana pasada. (LATAM pref.)", "en": "Have you seen that film? — Yes, I saw it last week." },
+      { "es": "Hemos llegado. Podemos empezar.", "en": "We've arrived. We can start." }
+    ]
+  },
+  {
+    "id": "b2-g7", "level": "b2", "category": "Discourse Connectors",
+    "title": "Conectores de contraste y matiz",
+    "rule": "Key contrast connectors: sin embargo (however), no obstante (nonetheless), aunque (although/even though — +ind. for fact), a pesar de (que) (in spite of), si bien (while/even though), ahora bien (however/now then — to introduce a key point).",
+    "examples": [
+      { "es": "Es un plan interesante; sin embargo, tiene riesgos.", "en": "It's an interesting plan; however, it has risks." },
+      { "es": "Aunque estaba cansado, terminó el proyecto.", "en": "Even though he was tired, he finished the project." },
+      { "es": "A pesar de todo, lo lograron.", "en": "Despite everything, they achieved it." }
+    ]
+  },
+  {
+    "id": "b2-g8", "level": "b2", "category": "Discourse Connectors",
+    "title": "Conectores de causa, consecuencia y finalidad",
+    "rule": "Cause: porque (+ indicative), ya que/dado que/puesto que (given that — formal). Consequence: por eso/por lo tanto/en consecuencia (therefore). Purpose: para (que), a fin de (que), con el objeto de.",
+    "examples": [
+      { "es": "Ya que no puedes venir, llamamos por video.", "en": "Since you can't come, we'll call by video." },
+      { "es": "Llovió mucho; por lo tanto, cancelamos el partido.", "en": "It rained a lot; therefore, we cancelled the game." },
+      { "es": "Hablamos despacio para que todos entiendan.", "en": "We speak slowly so that everyone understands." }
+    ]
+  },
+  {
+    "id": "b2-g9", "level": "b2", "category": "Passive Voice",
+    "title": "La voz pasiva con ser + participio",
+    "rule": "Spanish has a true passive: ser + past participle (+ por + agent). The participle agrees in gender and number with the subject. More formal/written. In spoken Spanish, the 'se' passive or active voice is usually preferred.",
+    "examples": [
+      { "es": "El libro fue escrito por García Márquez.", "en": "The book was written by García Márquez." },
+      { "es": "Las leyes fueron aprobadas por el parlamento.", "en": "The laws were passed by parliament." },
+      { "es": "Los premios serán entregados el viernes.", "en": "The prizes will be given out on Friday." }
+    ]
+  },
+  {
+    "id": "b2-g10", "level": "b2", "category": "Passive Voice",
+    "title": "La 'se' pasiva e impersonal",
+    "rule": "Se + third person verb. Pasiva refleja: subject exists but is unknown (Se vendieron muchas entradas). Impersonal se: no subject at all (Se dice que…, Se habla español aquí). Very common in signs, instructions, and general statements.",
+    "examples": [
+      { "es": "Se vende piso. / Se alquilan habitaciones.", "en": "Apartment for sale. / Rooms for rent." },
+      { "es": "Se dice que va a nevar esta semana.", "en": "They say / It is said that it's going to snow this week." },
+      { "es": "En este restaurante se come muy bien.", "en": "You eat very well in this restaurant. (impersonal)" }
+    ]
+  },
+  {
+    "id": "b2-g11", "level": "b2", "category": "Irregular Verbs",
+    "title": "Verbos con dos participios",
+    "rule": "Some verbs have two past participles: a regular one (used with haber in compound tenses) and an irregular one (used as an adjective with ser/estar). Common pairs: imprimir (imprimido/impreso), freír (freído/frito), proveer (proveído/provisto).",
+    "examples": [
+      { "es": "He imprimido el documento. / El documento está impreso.", "en": "I have printed the document. / The document is printed." },
+      { "es": "Han freído el pollo. / El pollo está frito.", "en": "They fried the chicken. / The chicken is fried." },
+      { "es": "He satisfecho los requisitos. / Estoy satisfecho.", "en": "I have fulfilled the requirements. / I am satisfied." }
+    ]
+  },
+  {
+    "id": "b2-g12", "level": "b2", "category": "Pronouns",
+    "title": "Posición de los pronombres átonos",
+    "rule": "With conjugated verbs: pronoun goes before (te lo digo). With infinitives and gerunds: pronoun can attach to the end or precede the auxiliary (voy a decírtelo / te lo voy a decir). With affirmative imperatives: pronoun always attaches (dímelo). With negative imperatives: pronoun goes before (no me lo digas).",
+    "examples": [
+      { "es": "Te lo voy a decir. / Voy a decírtelo.", "en": "I'm going to tell you (it). — both positions OK" },
+      { "es": "Dímelo. / No me lo digas.", "en": "Tell me (it). / Don't tell me (it)." },
+      { "es": "Estoy pensándolo. / Lo estoy pensando.", "en": "I'm thinking about it. — both OK" }
+    ]
+  }
+]
